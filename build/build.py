@@ -165,7 +165,7 @@ def footer_en(r):
     year = datetime.date.today().year
     return '''<footer class="site-footer"><div class="wrap"><div class="card">
   <span style="font-size:21px">%(b1)s<strong>%(b2)s</strong> · %(tag)s</span>
-  <nav aria-label="Footer"><a href="%(r)sresume-examples/">Resume examples</a><a href="%(r)sresume-templates/">Resume templates</a><a href="%(r)sguides/">Guides</a><a href="%(r)sabout/">About</a><a href="%(r)sprivacy/">Privacy</a><a href="%(r)scontact/">Contact</a><a href="%(r)sterms/">Terms</a>%(sup)s</nav>
+  <nav aria-label="Footer"><a href="%(r)sresume-examples/">Resume examples</a><a href="%(r)sresume-templates/">Resume templates</a><a href="%(r)sguides/">Guides</a><a href="%(r)sabout/">About</a><a href="%(r)sprivacy/">Privacy</a><a href="%(r)scontact/">Contact</a><a href="%(r)sterms/">Terms</a><a href="%(r)sapp/DocAura.apk" download>Android app</a>%(sup)s</nav>
   <small>© %(y)s %(brand)s · <a href="%(r)scontact/">hello@docaura.online</a> · Your files are processed on your own device and are never uploaded.</small>
 </div></div></footer>''' % dict(r=r, b1=BRAND['name_light'], b2=BRAND['name_bold'], brand=BRAND['name'], y=year, sup=('<a href="%ssupport/">☕ Support us</a>' % r) if SUPPORT_ON else '', tag=html.escape(BRAND.get('tagline', 'free tools for everyone')))
 
@@ -194,6 +194,25 @@ def tool_grid(r, exclude=None):
 def related(r, slugs):
     return '<nav class="related" aria-label="Related tools">' + ''.join(
         '<a href="%s%s/">%s</a>' % (r, s, TOOL_BY_SLUG[s]['name']) for s in slugs) + '</nav>'
+
+# Short demo videos on our YouTube channel, shown on the matching tool page (link + VideoObject schema for video search).
+VIDEOS = {
+    'resize-image-to-40kb': ('0WjI7xg_3WU', 'Photo too big for exam form? Resize to 40KB free', 'A 2.4 MB photo becomes 39 KB in seconds with the free DocAura photo resizer.', 'PT28S'),
+    'resize-image': ('0WjI7xg_3WU', 'Photo too big for exam form? Resize to 40KB free', 'A 2.4 MB photo becomes 39 KB in seconds with the free DocAura photo resizer.', 'PT28S'),
+    'resume-builder': ('7aisDWj9ZTA', 'Make a resume in 10 minutes, free and no sign-up', 'Pick one of 25 free designs, fill in simple boxes and download a clean PDF.', 'PT32S'),
+    'cover-letter': ('ZxrxF8d3SpM', 'Write a cover letter in 1 minute, free', 'DocAura drafts a cover letter from your resume in the same design. Change anything and download a PDF.', 'PT27S'),
+}
+
+def video_html(slug):
+    v = VIDEOS.get(slug)
+    if not v: return ''
+    vid, title, desc, dur = v
+    data = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': title, 'description': desc,
+            'thumbnailUrl': ['https://i.ytimg.com/vi/%s/hqdefault.jpg' % vid], 'uploadDate': '2026-12-01T18:00:00+05:30',
+            'duration': dur, 'contentUrl': 'https://www.youtube.com/shorts/%s' % vid, 'embedUrl': 'https://www.youtube.com/embed/%s' % vid}
+    return ('<section class="section"><h2>Watch how it works</h2><div class="yt-btns"><a class="yt-btn" href="https://www.youtube.com/shorts/%s" target="_blank" rel="noopener" data-yt="short-%s">'
+            '<span class="yt-ic">▶️</span><span><b>%s</b><small>30-second video on YouTube</small></span></a></div></section>'
+            '<script type="application/ld+json">%s</script>') % (vid, slug, html.escape(title), json.dumps(data))
 
 def faq_html(faqs, lang='en'):
     if not faqs: return ''
@@ -523,6 +542,7 @@ def tool_shell(meta, body, r):
   %(body)s
   %(support)s
   %(sizes)s
+  %(video)s
   <div class="ad-slot"></div>
   %(howto)s
   %(faq)s
@@ -531,7 +551,7 @@ def tool_shell(meta, body, r):
 </main>''' % dict(r=r, home=(r + 'hi/') if hi else r, backl=HI.UI['back'] if hi else 'Back to all tools',
                   promise=''.join('<span>%s %s</span>' % (icon('check', 18, '#1D6B45', 3), t) for t in (HI.UI['promise'] if hi else ['No daily limit', 'No watermark', 'No sign-up', 'Files never uploaded'])),
                   otherh=HI.UI['other_h'] if hi else 'Other free tools', back=icon('back', 26, '#3B2D8F', 2.6), h1=meta['h1'], sub=meta.get('sub', ''), ps=ps, body=body, chk=icon('check', 18, '#1D6B45', 3), guide='' if hi else (('<section class="section"><h2>Learn more</h2><div class="guide-grid">' + ''.join('<a class="guide-card" href="%s%s/"><span class="g-tag">Guide</span><b>%s</b><span>%s</span></a>' % (r, g['slug'], html.escape(g['h1']), html.escape(g['desc'])) for g in GUIDES if g.get('cta') == gslug) + '</div></section>') if any(g.get('cta') == gslug for g in GUIDES) else ''),
-                  support=support_html(r, 'after', meta.get('lang', 'en')), sizes=size_links(r, meta) + variant_links(r, meta), howto=meta.get('howto_html', ''), faq=faq_html(meta.get('faq'), meta.get('lang', 'en')),
+                  support=support_html(r, 'after', meta.get('lang', 'en')), sizes=size_links(r, meta) + variant_links(r, meta), video='' if hi else video_html(slug), howto=meta.get('howto_html', ''), faq=faq_html(meta.get('faq'), meta.get('lang', 'en')),
                   related=meta['related_html'] if hi and meta.get('related_html') else related(r, rel_slugs))
 
 ADS_ON = bool(CONFIG.get('adsense_client'))
@@ -740,7 +760,7 @@ def page(meta, body):
     if meta.get('article'):
         body = article_shell(meta, body, r)
     body = re.sub(r'\{\{TOPIC_GUIDES:(\w+)\}\}', lambda m: '<div class="guide-grid">' + ''.join('<a class="guide-card" href="%s%s/"><span class="g-tag">Guide</span><b>%s</b><span>%s</span></a>' % (r, g['slug'], html.escape(g['h1']), html.escape(g['desc'])) for g in GUIDES if g.get('topic') == m.group(1)) + '</div>', body)
-    body = body.replace('{{GUIDE_CARDS}}', guide_cards(r, 3)).replace('{{ALL_GUIDES}}', guide_cards(r))
+    body = body.replace('{{VIDEO}}', video_html(slug)).replace('{{GUIDE_CARDS}}', guide_cards(r, 3)).replace('{{ALL_GUIDES}}', guide_cards(r))
     body = body.replace('{{EMAIL}}', email_html()).replace('{{R}}', r).replace('{{TOOL_GRID}}', tool_grid(r)).replace('{{BRAND}}', BRAND['name']).replace('{{EMAIL}}', email_html()).replace('{{ANALYTICS_NOTE}}', ANALYTICS_NOTE).replace('{{SUPPORT_AFTER}}', support_html(r, 'after')).replace('{{SUPPORT_HOME}}', support_html(r, 'home')).replace('{{SUPPORT_FULL}}', support_html(r, 'full')).replace('{{UPDATED}}', CONFIG.get('policy_updated', '19 October 2026'))
     body = re.sub(r'\{\{ICON:(\w+):(\d+):([#\w]+)\}\}', lambda m: icon(m.group(1), int(m.group(2)), m.group(3)), body)
     from seo_titles import TITLES, short_desc

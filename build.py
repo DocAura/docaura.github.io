@@ -28,8 +28,8 @@ E = html.escape
 # Indian scripts (consistent bold headlines); Noto Sans is the most readable body
 # face for each script. Latin uses Fraunces (characterful serif) + Source Serif 4.
 FONTS = {
-    "en": ("Fraunces:opsz,wght@9..144,700;9..144,900", "Source+Serif+4:opsz,wght@8..60,400;8..60,600",
-           "'Fraunces', Georgia, serif", "'Source Serif 4', Georgia, serif"),
+    "en": ("Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800", "Newsreader:opsz,wght@6..72,400;6..72,600",
+           "'Bricolage Grotesque', 'Inter', system-ui, sans-serif", "'Newsreader', Georgia, serif"),
     "te": ("Anek+Telugu:wght@600;800", "Noto+Sans+Telugu:wght@400;600",
            "'Anek Telugu', sans-serif", "'Noto Sans Telugu', sans-serif"),
     "hi": ("Anek+Devanagari:wght@600;800", "Noto+Sans+Devanagari:wght@400;600",
@@ -95,7 +95,7 @@ def L(lang, key):
 
 CSS = """
 :root{--paper:#faf7f2;--ink:#141414;--soft:#5b5853;--line:#e7e1d8;--card:#fff;--accent:#e63b2e;--accent-ink:#fff;
---tint:#fff1ec;--ui:'Inter',system-ui,sans-serif;--head:'Fraunces',Georgia,serif;--body:'Source Serif 4',Georgia,serif}
+--tint:#fff1ec;--ui:'Inter',system-ui,sans-serif;--head:'Bricolage Grotesque','Inter',system-ui,sans-serif;--body:'Newsreader',Georgia,serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#111110;--ink:#f1eee9;--soft:#a39f98;--line:#2a2927;--card:#191917;--tint:#2a1714;color-scheme:dark}}
 :root[data-theme=dark]{--paper:#111110;--ink:#f1eee9;--soft:#a39f98;--line:#2a2927;--card:#191917;--tint:#2a1714;color-scheme:dark}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
@@ -137,7 +137,7 @@ html:not([lang=en]) .blast{letter-spacing:0;text-transform:none;font-family:var(
 /* type */
 .kicker{font-family:var(--ui);font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .meta{font-family:var(--ui);font-size:.8rem;color:var(--soft)}
-h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.015em;margin:0}
+h1,h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.025em;margin:0}
 /* home */
 .lead{display:grid;gap:28px;padding:36px 0 32px;border-bottom:1px solid var(--line)}
 @media(min-width:860px){.lead{grid-template-columns:1.6fr 1fr}}

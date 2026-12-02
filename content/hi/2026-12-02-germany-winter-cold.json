@@ -1,0 +1,60 @@
+{
+ "topic": "जर्मनी की ठंड",
+ "kicker": "मौसम",
+ "title": "क्या इस सर्दी जर्मनी में −30°C होगा? मौसम विशेषज्ञ असल में क्या कह रहे हैं",
+ "description": "रिकॉर्ड ताकत वाला अल नीनो बन रहा है। लेकिन विशेषज्ञ कहते हैं कि इंटरनेट पर घूम रहे डरावने आंकड़ों को सावधानी से देखें।",
+ "tldr": [
+  "संभवतः अब तक का सबसे ताकतवर अल नीनो बन रहा है।",
+  "जर्मनी का आधिकारिक न्यूनतम तापमान −37.8°C (1929)।",
+  "बर्फीली घाटियों में −20 से −25°C संभव।"
+ ],
+ "tags": [
+  "जर्मनी",
+  "मौसम",
+  "अल नीनो"
+ ],
+ "sections": [
+  {
+   "heading": "सीधा जवाब",
+   "paragraphs": [
+    "कुछ ठंडी घाटियों में मुमकिन है, पर पूरे देश में ऐसा होने की संभावना कम है।",
+    "मौसम विशेषज्ञ योहानेस हाबरमेल के मुताबिक बर्फ से ढकी घाटियों में −20 से −25°C तक पारा जा सकता है। मैदानी इलाकों में −40°C असंभव है।"
+   ]
+  },
+  {
+   "heading": "चर्चा क्यों",
+   "paragraphs": [
+    "प्रशांत महासागर का पानी गर्म होने से बनने वाला अल नीनो इस बार बहुत ताकतवर है। यह 1997-98 और 2015-16 से भी तेज़ हो सकता है।",
+    "मैक्स प्लांक संस्थान की एक शोधकर्ता के मुताबिक इससे जनवरी से मध्य यूरोप में तेज़ ठंडी हवाओं की संभावना बढ़ सकती है।"
+   ]
+  },
+  {
+   "heading": "असली बात",
+   "paragraphs": [
+    "अल नीनो यूरोप पर सीधा असर नहीं डालता। बड़े मौसम मॉडल अभी इस सर्दी के सामान्य रहने की ओर इशारा कर रहे हैं।",
+    "जर्मन मौसम सेवा ने चेताया है कि लंबी अवधि के अनुमान बहुत अनिश्चित होते हैं।"
+   ]
+  }
+ ],
+ "slug": "2026-12-02-germany-winter-cold",
+ "lang": "hi",
+ "category": "science",
+ "date": "2026-12-02T07:04+00:00",
+ "sources": [
+  {
+   "title": "Minus 40 Grad in Deutschland? Wie kalt es bei uns wirklich werden kann",
+   "link": "https://www.daswetter.com/nachrichten/vorhersage/minus-40-grad-in-deutschland-wie-kalt-es-bei-uns-wirklich-werden-kann-und-welche-rolle-der-monster-el-nino-spielt.html",
+   "source": "Meteored / daswetter.com"
+  },
+  {
+   "title": "How will the 'super El Niño' affect winter weather in Germany?",
+   "link": "https://www.thelocal.de/20261014/how-will-the-super-el-nino-affect-winter-weather-in-germany",
+   "source": "The Local"
+  },
+  {
+   "title": "Latest news bulletin, 2 December 2026",
+   "link": "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
+   "source": "Euronews"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1200px;height:675px;overflow:hidden;font-family:'Inter','DejaVu Sans',sans-serif}
+.s{width:1200px;height:675px;position:relative;overflow:hidden;display:none}
+.s.on{display:block}
+svg{display:block}
+</style></head><body>
+
+<!-- 1. Estonia border -->
+<div class="s" id="estonia"><svg width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="e-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9c3d9"/><stop offset="1" stop-color="#e7eef3"/></linearGradient>
+ <linearGradient id="e-road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d646b"/><stop offset="1" stop-color="#2f3439"/></linearGradient>
+ <pattern id="e-stripe" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="40" fill="#d7262b"/><rect x="20" width="20" height="40" fill="#fff"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#e-sky)"/>
+<!-- pine forest -->
+<g fill="#3c5a4a">
+ <path d="M0 380 L40 300 L80 380Z M60 380 L105 285 L150 380Z M130 380 L170 310 L210 380Z M190 380 L240 280 L290 380Z M270 380 L310 305 L350 380Z"/>
+ <path d="M850 380 L890 300 L930 380Z M910 380 L955 280 L1000 380Z M980 380 L1020 310 L1060 380Z M1040 380 L1090 285 L1140 380Z M1110 380 L1155 300 L1200 380Z"/>
+</g>
+<g fill="#2c463a">
+ <path d="M-20 400 L30 320 L80 400Z M90 400 L140 330 L190 400Z M230 400 L275 325 L320 400Z"/>
+ <path d="M880 400 L925 325 L970 400Z M1010 400 L1060 320 L1110 400Z M1130 400 L1175 330 L1220 400Z"/>
+</g>
+<rect y="380" width="1200" height="295" fill="#cfd8c9"/>
+<!-- road perspective -->
+<path d="M520 380 L680 380 L1020 675 L180 675Z" fill="url(#e-road)"/>
+<path d="M598 380 L602 380 L612 675 L588 675Z" fill="#f2d24b" opacity=".9"/>
+<!-- border booth -->
+<g transform="translate(760 300)">
+ <rect width="120" height="110" fill="#e9ecef" stroke="#9aa3ab" stroke-width="3"/>
+ <rect x="15" y="20" width="90" height="40" fill="#9fc0dc" stroke="#7c8a96" stroke-width="3"/>
+ <rect x="-10" y="-14" width="140" height="16" fill="#1f5fa8"/>
+</g>
+<!-- barrier -->
+<rect x="330" y="455" width="22" height="120" fill="#4b5157"/>
+<rect x="848" y="455" width="22" height="120" fill="#4b5157"/>
+<rect x="341" y="470" width="518" height="34" rx="6" fill="url(#e-stripe)" stroke="#8d1a1d" stroke-width="3"/>
+<!-- closed sign -->
+<g transform="translate(600 560)">
+ <circle r="70" fill="#fff" stroke="#d7262b" stroke-width="16"/>
+ <rect x="-44" y="-12" width="88" height="24" fill="#d7262b"/>
+</g>
+<!-- 3 crossing tags -->
+<g font-family="Inter,DejaVu Sans,sans-serif" font-weight="800" font-size="26" fill="#fff">
+ <g transform="translate(60 70)"><rect width="190" height="54" rx="27" fill="#141414"/><circle cx="30" cy="27" r="9" fill="#d7262b"/><text x="52" y="36">NARVA</text></g>
+ <g transform="translate(270 70)"><rect width="220" height="54" rx="27" fill="#141414"/><circle cx="30" cy="27" r="9" fill="#d7262b"/><text x="52" y="36">LUHAMAA</text></g>
+ <g transform="translate(510 70)"><rect width="210" height="54" rx="27" fill="#141414"/><circle cx="30" cy="27" r="9" fill="#d7262b"/><text x="52" y="36">KOIDULA</text></g>
+</g>
+<text x="60" y="215" font-family="Inter,DejaVu Sans,sans-serif" font-weight="900" font-size="64" fill="#141414">1.12.2026</text>
+<text x="1140" y="645" text-anchor="end" font-family="Inter,DejaVu Sans,sans-serif" font-size="16" fill="#ffffff" opacity=".8">Illustration · Trendy News</text>
+</svg></div>
+
+<!-- 2. Haldi to Parliament -->
+<div class="s" id="priya"><svg width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <radialGradient id="p-bg" cx=".35" cy=".45" r=".9"><stop offset="0" stop-color="#ffd84d"/><stop offset=".6" stop-color="#f6b51e"/><stop offset="1" stop-color="#e2850f"/></radialGradient>
+ <radialGradient id="p-bowl" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#d88a3a"/><stop offset="1" stop-color="#8a4a17"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#p-bg)"/>
+<!-- marigold garlands -->
+<g id="garland">
+ <path d="M0 0 Q300 140 600 40 Q900 -60 1200 90" fill="none" stroke="#2f7d32" stroke-width="5"/>
+</g>
+<g id="flowers"></g>
+<!-- brass bowl with turmeric -->
+<ellipse cx="330" cy="520" rx="210" ry="40" fill="#b9650f" opacity=".35"/>
+<path d="M140 400 Q330 620 520 400Z" fill="url(#p-bowl)"/>
+<ellipse cx="330" cy="400" rx="190" ry="44" fill="#a8581b"/>
+<ellipse cx="330" cy="398" rx="170" ry="36" fill="#f2b705"/>
+<ellipse cx="300" cy="390" rx="90" ry="16" fill="#ffd23f" opacity=".8"/>
+<!-- parliament-style domed building silhouette (generic) -->
+<g transform="translate(760 230)" fill="#7a3d07" opacity=".85">
+ <rect x="0" y="180" width="380" height="20"/>
+ <rect x="20" y="110" width="340" height="70"/>
+ <g fill="#f6c34a" opacity=".9">
+  <rect x="40" y="122" width="14" height="50"/><rect x="72" y="122" width="14" height="50"/><rect x="104" y="122" width="14" height="50"/><rect x="136" y="122" width="14" height="50"/>
+  <rect x="230" y="122" width="14" height="50"/><rect x="262" y="122" width="14" height="50"/><rect x="294" y="122" width="14" height="50"/><rect x="326" y="122" width="14" height="50"/>
+ </g>
+ <path d="M130 110 A60 60 0 0 1 250 110Z"/>
+ <rect x="186" y="20" width="8" height="34"/>
+</g>
+<!-- flight path -->
+<path d="M520 300 C620 160 760 140 880 190" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round"/>
+<g transform="translate(880 188) rotate(20)"><path d="M0 0 L-34 -10 L-30 0 L-34 10Z" fill="#fff"/></g>
+<!-- cricket ball -->
+<g transform="translate(1060 560)">
+ <circle r="58" fill="#b3121b"/>
+ <path d="M-40 -42 Q0 0 -40 42" stroke="#f6e7d0" stroke-width="5" fill="none" stroke-dasharray="6 6"/>
+ <path d="M-28 -50 Q14 0 -28 50" stroke="#f6e7d0" stroke-width="5" fill="none" stroke-dasharray="6 6"/>
+ <circle cx="-18" cy="-20" r="14" fill="#fff" opacity=".18"/>
+</g>
+<text x="60" y="110" font-family="Inter,DejaVu Sans,sans-serif" font-weight="900" font-size="58" fill="#5a2a00">4.12.2026</text>
+<text x="1140" y="650" text-anchor="end" font-family="Inter,DejaVu Sans,sans-serif" font-size="16" fill="#5a2a00" opacity=".8">Illustration · Trendy News</text>
+</svg></div>
+
+<!-- 3. GTA 6 revenue chart -->
+<div class="s" id="gta"><svg width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="g-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6aa2"/><stop offset=".55" stop-color="#8a3df0"/><stop offset="1" stop-color="#1b1446"/></linearGradient>
+ <linearGradient id="g-bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#g-bg)"/>
+<circle cx="980" cy="210" r="150" fill="#ffd166" opacity=".9"/>
+<g fill="#1b1446" opacity=".55">
+ <rect x="0" y="470" width="1200" height="205"/>
+ <path d="M760 470 L770 300 L790 300 L800 470Z M820 470 L830 260 L850 260 L860 470Z M900 470 L905 330 L925 330 L930 470Z"/>
+</g>
+<!-- palm trees -->
+<g stroke="#1b1446" stroke-width="10" fill="none" opacity=".8" stroke-linecap="round">
+ <path d="M1080 470 Q1070 380 1095 300"/><path d="M1130 470 Q1135 400 1120 340"/>
+</g>
+<g fill="#1b1446" opacity=".8">
+ <path d="M1095 300 q-60 -10 -90 30 q50 -15 90 -30Z M1095 300 q60 -20 90 20 q-50 -10 -90 -20Z M1095 300 q-20 -50 -70 -60 q40 25 70 60Z M1095 300 q30 -45 80 -45 q-45 15 -80 45Z"/>
+</g>
+<!-- bars -->
+<g font-family="Inter,DejaVu Sans,sans-serif">
+ <line x1="90" y1="560" x2="680" y2="560" stroke="#fff" stroke-width="3" opacity=".7"/>
+ <rect x="140" y="374" width="190" height="186" rx="10" fill="#fff" opacity=".85"/>
+ <rect x="420" y="140" width="190" height="420" rx="10" fill="url(#g-bar)"/>
+ <text x="235" y="352" text-anchor="middle" font-weight="900" font-size="46" fill="#fff">$815.7M</text>
+ <text x="515" y="118" text-anchor="middle" font-weight="900" font-size="56" fill="#fff">$1.84B</text>
+ <text x="235" y="605" text-anchor="middle" font-weight="800" font-size="26" fill="#fff">GTA V · 2013</text>
+ <text x="515" y="605" text-anchor="middle" font-weight="800" font-size="26" fill="#fff">GTA VI · 2026*</text>
+ <text x="90" y="650" font-size="17" fill="#fff" opacity=".85">* Sensor Tower estimate incl. pre-orders. GTA V: first 24 hours.</text>
+</g>
+<text x="1140" y="650" text-anchor="end" font-family="Inter,DejaVu Sans,sans-serif" font-size="16" fill="#fff" opacity=".8">Graphic · Trendy News</text>
+</svg></div>
+
+<!-- 4. Germany cold -->
+<div class="s" id="cold"><svg width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="c-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3557"/><stop offset="1" stop-color="#7fa7c9"/></linearGradient>
+ <linearGradient id="c-merc" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4cc9f0"/><stop offset="1" stop-color="#4361ee"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#c-sky)"/>
+<g id="snow" fill="#fff"></g>
+<!-- snowy hills & village -->
+<path d="M0 470 Q250 380 520 450 T1200 420 V675 H0Z" fill="#dfe9f2"/>
+<path d="M0 540 Q300 470 650 530 T1200 510 V675 H0Z" fill="#f4f8fb"/>
+<g transform="translate(140 430)">
+ <rect x="0" y="40" width="90" height="70" fill="#8d5a3b"/><path d="M-12 44 L45 0 L102 44Z" fill="#fff"/><rect x="34" y="70" width="22" height="40" fill="#3b2a1f"/><rect x="12" y="56" width="16" height="16" fill="#ffd166"/>
+ <rect x="130" y="60" width="70" height="55" fill="#a0522d"/><path d="M120 64 L165 28 L210 64Z" fill="#fff"/><rect x="150" y="78" width="14" height="14" fill="#ffd166"/>
+</g>
+<!-- thermometer -->
+<g transform="translate(820 70)" font-family="Inter,DejaVu Sans,sans-serif">
+ <rect x="60" y="0" width="70" height="440" rx="35" fill="#fff"/>
+ <circle cx="95" cy="470" r="62" fill="#fff"/>
+ <circle cx="95" cy="470" r="46" fill="url(#c-merc)"/>
+ <rect x="80" y="399" width="30" height="71" fill="url(#c-merc)"/>
+ <!-- scale: y = 40 + (0 - t) * (380/40)  -> t=0 at 40, t=-40 at 420 -->
+ <g stroke="#1d3557" stroke-width="3"><line x1="130" y1="40" x2="150" y2="40"/><line x1="130" y1="135" x2="150" y2="135"/><line x1="130" y1="230" x2="150" y2="230"/><line x1="130" y1="325" x2="150" y2="325"/><line x1="130" y1="420" x2="150" y2="420"/></g>
+ <g font-size="22" font-weight="700" fill="#fff"><text x="160" y="48">0°</text><text x="160" y="143">−10°</text><text x="160" y="238">−20°</text><text x="160" y="333" fill="#1d3557">−30°</text><text x="160" y="428" fill="#1d3557">−40°</text></g>
+ <!-- possible band -20..-25 -->
+ <rect x="56" y="230" width="78" height="48" fill="#4cc9f0" opacity=".45"/>
+ <!-- record -37.8 -->
+ <line x1="20" y1="399" x2="140" y2="399" stroke="#e63946" stroke-width="5"/>
+</g>
+<g font-family="Inter,DejaVu Sans,sans-serif" fill="#fff">
+ <text x="60" y="130" font-weight="900" font-size="96">−37.8°C</text>
+ <text x="64" y="180" font-weight="800" font-size="40" fill="#ff8a93">1929</text>
+ <text x="60" y="290" font-weight="900" font-size="64" fill="#a8e6ff">−20 … −25°C</text>
+ <text x="64" y="335" font-weight="800" font-size="40" opacity=".9">2026/27 ?</text>
+</g>
+<text x="1140" y="650" text-anchor="end" font-family="Inter,DejaVu Sans,sans-serif" font-size="16" fill="#1d3557" opacity=".8">Graphic · Trendy News</text>
+</svg></div>
+
+<!-- 5. Hula hoop record -->
+<div class="s" id="hoop"><svg width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+ <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0fb9b1"/><stop offset="1" stop-color="#0a6e8a"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#h-bg)"/>
+<circle cx="880" cy="340" r="300" fill="#fff" opacity=".07"/>
+<!-- stylised girl silhouette, back view with hair bun -->
+<g transform="translate(880 120)">
+ <!-- motion rings around bun -->
+ <g fill="none" stroke-width="10" stroke-linecap="round">
+  <ellipse cx="0" cy="30" rx="150" ry="34" stroke="#ffd166"/>
+  <ellipse cx="0" cy="30" rx="185" ry="44" stroke="#ff6b6b" opacity=".7" stroke-dasharray="40 30"/>
+  <ellipse cx="0" cy="30" rx="220" ry="54" stroke="#fff" opacity=".45" stroke-dasharray="20 40"/>
+ </g>
+ <circle cx="0" cy="40" r="34" fill="#2b2b2b"/>
+ <circle cx="0" cy="110" r="62" fill="#2b2b2b"/>
+ <path d="M-40 170 L40 170 L46 210 L-46 210Z" fill="#e0a37a"/>
+ <path d="M-110 230 Q0 190 110 230 L130 520 L-130 520Z" fill="#f25f5c"/>
+ <path d="M-110 240 L-170 400" stroke="#e0a37a" stroke-width="30" stroke-linecap="round"/>
+ <path d="M110 240 L170 400" stroke="#e0a37a" stroke-width="30" stroke-linecap="round"/>
+ <!-- front arc of ring over the bun -->
+ <path d="M-150 30 A150 34 0 0 0 150 30" fill="none" stroke="#ffd166" stroke-width="10"/>
+</g>
+<g font-family="Inter,DejaVu Sans,sans-serif" fill="#fff">
+ <text x="60" y="270" font-weight="900" font-size="230" letter-spacing="-8">86</text>
+ <text x="70" y="330" font-weight="800" font-size="44">30 s</text>
+ <g transform="translate(70 400)">
+  <rect width="420" height="26" rx="13" fill="#fff" opacity=".25"/>
+  <rect width="420" height="26" rx="13" fill="#ffd166"/>
+  <text x="430" y="22" font-size="24" font-weight="800">86</text>
+  <rect y="50" width="298" height="26" rx="13" fill="#fff" opacity=".55"/>
+  <text x="308" y="72" font-size="24" font-weight="800" opacity=".8">61 (2023)</text>
+ </g>
+ <text x="70" y="560" font-weight="800" font-size="34" opacity=".95">LUDHIANA · 11</text>
+</g>
+<text x="1140" y="650" text-anchor="end" font-family="Inter,DejaVu Sans,sans-serif" font-size="16" fill="#fff" opacity=".8">Illustration · Trendy News</text>
+</svg></div>
+
+<script>
+// marigold flowers along garland
+(function(){var g=document.getElementById('flowers');var s='';for(var i=0;i<=24;i++){var t=i/24,x=t*1200,y;
+ if(t<.5){var u=t/.5;y=(1-u)*(1-u)*0+2*(1-u)*u*140+u*u*40;}else{var u=(t-.5)/.5;y=(1-u)*(1-u)*40+2*(1-u)*u*(-60)+u*u*90;}
+ var c=i%2?'#ff8c00':'#ffb703';s+='<circle cx="'+x+'" cy="'+y+'" r="22" fill="'+c+'"/><circle cx="'+x+'" cy="'+y+'" r="9" fill="#e85d04"/>';}
+ g.innerHTML=s;})();
+(function(){var g=document.getElementById('snow'),s='',r=7;for(var i=0;i<140;i++){var x=(i*137)%1200,y=(i*71)%470,rad=(i%4)+1.5;s+='<circle cx="'+x+'" cy="'+y+'" r="'+rad+'" opacity="'+(.4+(i%5)/10)+'"/>';}g.innerHTML=s;})();
+var id=location.hash.slice(1);document.getElementById(id).classList.add('on');
+</script>
+</body></html>

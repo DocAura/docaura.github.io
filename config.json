@@ -1,0 +1,39 @@
+{
+  "site_name": "Trendy News",
+  "base_url": "https://docaura.online/trendynews",
+  "tagline": "What the world is talking about, in your language",
+  "languages": {
+    "en": {
+      "name": "English",
+      "native": "English"
+    },
+    "te": {
+      "name": "Telugu",
+      "native": "తెలుగు"
+    },
+    "hi": {
+      "name": "Hindi",
+      "native": "हिन्दी"
+    },
+    "ta": {
+      "name": "Tamil",
+      "native": "தமிழ்"
+    },
+    "bn": {
+      "name": "Bengali",
+      "native": "বাংলা"
+    }
+  },
+  "trend_regions": [
+    "IN",
+    "US",
+    "GB"
+  ],
+  "topics_per_run": 2,
+  "skip_days": 3,
+  "gemini_model": "gemini-2.5-flash",
+  "adsense_client": "ca-pub-7715737614956531",
+  "contact_email": "contact@docaura.online",
+  "goatcounter_code": "trendynews-docaura",
+  "ga4_id": ""
+}

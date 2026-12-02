@@ -1,0 +1,41 @@
+{
+ "topic": "Yawning",
+ "slug": "contagious-yawn",
+ "lang": "en",
+ "date": "2026-12-01T19:29+00:00",
+ "kicker": "Sample · Mind",
+ "title": "You just read the word 'yawn'. Did you feel the urge?",
+ "description": "Contagious yawning is real, and scientists are still debating exactly why it happens.",
+ "tldr": [
+  "Seeing or reading about yawns can trigger one.",
+  "It may be linked to social bonding.",
+  "Dogs can catch yawns from humans too."
+ ],
+ "tags": [
+  "Brain",
+  "Behaviour",
+  "Science"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "Nobody knows for sure. A leading idea is that it is linked to empathy and social connection.",
+    "Some studies found people catch yawns more often from family and friends than from strangers."
+   ]
+  },
+  {
+   "heading": "Not just humans",
+   "paragraphs": [
+    "Chimpanzees catch yawns from each other. Some studies suggest dogs can catch them from their owners."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

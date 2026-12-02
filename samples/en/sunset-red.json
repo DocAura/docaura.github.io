@@ -1,0 +1,42 @@
+{
+ "topic": "Red sunsets",
+ "slug": "sunset-red",
+ "lang": "en",
+ "date": "2026-12-02T02:29+00:00",
+ "kicker": "Sample · Nature",
+ "title": "Why the sky turns red at sunset, but is blue at noon",
+ "description": "It's the same sunlight. What changes is how much air it has to travel through to reach you.",
+ "tldr": [
+  "Air scatters blue light the most.",
+  "At sunset, light travels through far more air.",
+  "Blue is scattered away, leaving reds and oranges."
+ ],
+ "tags": [
+  "Science",
+  "Sky",
+  "Explainer"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "Tiny air molecules scatter short blue wavelengths more than long red ones. This is called Rayleigh scattering.",
+    "At noon, scattered blue light reaches you from every direction, so the sky looks blue."
+   ]
+  },
+  {
+   "heading": "Why sunset is different",
+   "paragraphs": [
+    "When the sun is low, its light crosses much more atmosphere. Most of the blue gets scattered out along the way.",
+    "What survives is mostly red, orange and yellow."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "topic": "Plane windows",
+ "slug": "round-plane-windows",
+ "lang": "en",
+ "date": "2026-12-02T04:29+00:00",
+ "kicker": "Sample · Aviation",
+ "title": "Plane windows were once square. Two crashes changed that forever",
+ "description": "In 1954 two de Havilland Comet jets broke apart in mid-air. Investigators traced the cracks to sharp corners.",
+ "tldr": [
+  "Early jet windows had square corners.",
+  "Stress built up at the corners and caused cracks.",
+  "Rounded windows spread the stress evenly."
+ ],
+ "tags": [
+  "Aviation",
+  "Safety",
+  "History"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "Square corners concentrate stress. Round corners spread it out.",
+    "At high altitude, a cabin is pressurised and expands slightly on every flight. That puts repeated strain on the frame."
+   ]
+  },
+  {
+   "heading": "What happened to the Comet",
+   "paragraphs": [
+    "The Comet was the world's first jet airliner. In 1954, two of them broke apart in flight.",
+    "Tests found metal fatigue cracks growing from the corners of openings in the cabin."
+   ]
+  },
+  {
+   "heading": "The lasting lesson",
+   "paragraphs": [
+    "Since then, airliner windows have rounded corners. It is one of aviation's most famous safety lessons."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

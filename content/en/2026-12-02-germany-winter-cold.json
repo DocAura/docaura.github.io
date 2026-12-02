@@ -1,0 +1,61 @@
+{
+ "topic": "Germany winter",
+ "kicker": "Weather",
+ "title": "Could Germany hit −30°C this winter? Here's what forecasters actually say",
+ "description": "A record-strength El Niño is building. But weather experts say the scariest numbers online need a big asterisk.",
+ "tldr": [
+  "A possibly record-strong El Niño is developing.",
+  "Germany's official record low is −37.8°C, set in 1929.",
+  "Experts say −20 to −25°C is possible in snowy valleys."
+ ],
+ "tags": [
+  "Germany",
+  "Weather",
+  "El Niño",
+  "Winter"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "Possible in a few cold valleys, but unlikely across the country.",
+    "Meteored forecaster Johannes Habermehl says −20 to −25°C remains possible in snowy basins. He calls −40°C in Germany's lowlands physically out of reach."
+   ]
+  },
+  {
+   "heading": "Why people are talking about it",
+   "paragraphs": [
+    "Scientists say a very strong El Niño, warm water in the Pacific, is building. It could be stronger than the big events of 1997/98 and 2015/16.",
+    "A researcher at the Max Planck Institute told The Local it could raise the chance of strong cold air reaching central Europe from January."
+   ]
+  },
+  {
+   "heading": "The catch",
+   "paragraphs": [
+    "El Niño affects Europe only indirectly. The main seasonal models currently lean towards a mild winter for 2026/27.",
+    "Germany's weather service warns long-range forecasts for Europe are highly uncertain. A break-up of the polar vortex could still bring a sudden cold snap."
+   ]
+  }
+ ],
+ "slug": "2026-12-02-germany-winter-cold",
+ "lang": "en",
+ "category": "science",
+ "date": "2026-12-02T07:04+00:00",
+ "sources": [
+  {
+   "title": "Minus 40 Grad in Deutschland? Wie kalt es bei uns wirklich werden kann",
+   "link": "https://www.daswetter.com/nachrichten/vorhersage/minus-40-grad-in-deutschland-wie-kalt-es-bei-uns-wirklich-werden-kann-und-welche-rolle-der-monster-el-nino-spielt.html",
+   "source": "Meteored / daswetter.com"
+  },
+  {
+   "title": "How will the 'super El Niño' affect winter weather in Germany?",
+   "link": "https://www.thelocal.de/20261014/how-will-the-super-el-nino-affect-winter-weather-in-germany",
+   "source": "The Local"
+  },
+  {
+   "title": "Latest news bulletin, 2 December 2026",
+   "link": "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
+   "source": "Euronews"
+  }
+ ]
+}

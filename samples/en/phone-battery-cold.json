@@ -1,0 +1,48 @@
+{
+ "topic": "Phone battery",
+ "slug": "phone-battery-cold",
+ "lang": "en",
+ "date": "2026-12-02T06:29+00:00",
+ "kicker": "Sample · Science",
+ "title": "Your phone shows 30% and suddenly dies in the cold. Here's what's going on",
+ "description": "The battery isn't broken. The chemistry inside simply slows down when temperatures drop.",
+ "tldr": [
+  "Lithium-ion batteries work slower in the cold.",
+  "The phone reads low voltage and shuts down early.",
+  "Warming it up usually brings the charge back."
+ ],
+ "tags": [
+  "Phones",
+  "Battery",
+  "Science"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "Phone batteries make power through a chemical reaction. Cold slows that reaction down.",
+    "Less power can flow at once, so the voltage dips. The phone thinks the battery is empty and switches off."
+   ]
+  },
+  {
+   "heading": "Is the charge really gone?",
+   "paragraphs": [
+    "Usually not. Once the phone warms up, much of the missing charge returns.",
+    "Very cold charging is different. Charging a frozen battery can damage it for good."
+   ]
+  },
+  {
+   "heading": "What you can do",
+   "paragraphs": [
+    "Keep the phone in an inside pocket in winter. Avoid charging it until it is back to room temperature."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

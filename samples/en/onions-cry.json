@@ -1,0 +1,42 @@
+{
+ "topic": "Onions",
+ "slug": "onions-cry",
+ "lang": "en",
+ "date": "2026-12-01T23:29+00:00",
+ "kicker": "Sample · Food",
+ "title": "Cutting onions makes you cry. The culprit is a gas made in seconds",
+ "description": "Slicing an onion starts a chain reaction that produces an irritating gas aimed right at your eyes.",
+ "tldr": [
+  "Cutting breaks onion cells open.",
+  "Enzymes create a gas that irritates the eyes.",
+  "A sharp knife and a cold onion help."
+ ],
+ "tags": [
+  "Food",
+  "Kitchen",
+  "Science"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "When you cut an onion, its cells break and chemicals mix. They form a gas called syn-propanethial-S-oxide.",
+    "The gas reaches your eyes, and they make tears to wash it away."
+   ]
+  },
+  {
+   "heading": "Simple tricks",
+   "paragraphs": [
+    "Chill the onion for 30 minutes first. Cold slows the reaction.",
+    "Use a sharp knife. It crushes fewer cells than a blunt one."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

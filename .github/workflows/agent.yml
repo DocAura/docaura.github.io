@@ -1,0 +1,47 @@
+name: Trending news agent
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"   # every 3 hours (UTC)
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  write-articles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python agent.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      # Review mode (default): new articles arrive as a pull request.
+      # Merge it from the GitHub app to publish.
+      - name: Open review pull request
+        if: vars.AUTO_PUBLISH != 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: articles-${{ github.run_id }}
+          title: "New trending articles"
+          body: "Check the articles, then merge to publish."
+          commit-message: "Add trending articles"
+          add-paths: |
+            content/**
+            data/**
+
+      # Auto mode: set repository variable AUTO_PUBLISH=true to skip review.
+      - name: Publish directly
+        if: vars.AUTO_PUBLISH == 'true'
+        run: |
+          git config user.name "trendy-bot"
+          git config user.email "bot@docaura.online"
+          git add content data
+          git commit -m "Add trending articles" || exit 0
+          git push

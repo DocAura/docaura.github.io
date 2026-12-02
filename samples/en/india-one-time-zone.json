@@ -1,0 +1,56 @@
+{
+ "topic": "India time zone",
+ "slug": "india-one-time-zone",
+ "lang": "en",
+ "date": "2026-12-02T07:29+00:00",
+ "kicker": "Sample · India time zone",
+ "title": "India is 2,900 km wide. So why does it run on one clock?",
+ "description": "In Arunachal Pradesh the sun rises almost two hours before it does in Gujarat, yet both read the same time.",
+ "tldr": [
+  "India uses one time zone, IST, for the whole country.",
+  "The sun rises up to 2 hours apart east to west.",
+  "Assam's tea gardens have long kept their own 'chai bagan' time."
+ ],
+ "tags": [
+  "India",
+  "Time zone",
+  "Explainer"
+ ],
+ "sections": [
+  {
+   "heading": "The short answer",
+   "paragraphs": [
+    "India chose one time zone after independence to keep the country running on a single schedule.",
+    "Trains, offices, banks and broadcasts all follow Indian Standard Time, or IST. That is five and a half hours ahead of UTC."
+   ]
+  },
+  {
+   "heading": "Why it causes problems in the east",
+   "paragraphs": [
+    "India stretches about 2,900 km from west to east. That gap is wide enough for nearly two hours of difference in sunrise.",
+    "In the northeast, the sun can rise before 5 a.m. in summer. By the time offices open, much of the daylight is gone."
+   ]
+  },
+  {
+   "heading": "The tea garden workaround",
+   "paragraphs": [
+    "Tea estates in Assam have long used an unofficial local time, about an hour ahead of IST.",
+    "Workers start and finish earlier, matching the real daylight."
+   ]
+  },
+  {
+   "heading": "Will it change?",
+   "paragraphs": [
+    "Experts and state leaders have suggested two zones many times. So far, the central government has kept one.",
+    "The main worry is confusion for railways, flights and national systems."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sample article: sources appear here",
+   "link": "https://example.com",
+   "source": "Example"
+  }
+ ]
+}

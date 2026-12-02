@@ -1,0 +1,60 @@
+{
+ "topic": "জার্মানির শীত",
+ "kicker": "আবহাওয়া",
+ "title": "এই শীতে জার্মানিতে কি −৩০°C হবে? আবহাওয়াবিদরা আসলে কী বলছেন",
+ "description": "রেকর্ড শক্তির এল নিনো তৈরি হচ্ছে। কিন্তু বিশেষজ্ঞরা বলছেন, অনলাইনে ঘোরা ভয়ের সংখ্যাগুলো সাবধানে দেখা দরকার।",
+ "tldr": [
+  "সম্ভবত রেকর্ড শক্তির এল নিনো তৈরি হচ্ছে।",
+  "জার্মানির সরকারি সর্বনিম্ন তাপমাত্রা −৩৭.৮°C (১৯২৯)।",
+  "বরফে ঢাকা উপত্যকায় −২০ থেকে −২৫°C সম্ভব।"
+ ],
+ "tags": [
+  "জার্মানি",
+  "আবহাওয়া",
+  "এল নিনো"
+ ],
+ "sections": [
+  {
+   "heading": "সোজা উত্তর",
+   "paragraphs": [
+    "কয়েকটি ঠান্ডা উপত্যকায় সম্ভব, তবে গোটা দেশে এমন হওয়ার সম্ভাবনা কম।",
+    "আবহাওয়াবিদ ইয়োহানেস হাবারমেলের মতে, বরফে ঢাকা উপত্যকায় পারদ −২০ থেকে −২৫°C পর্যন্ত নামতে পারে। সমতলে −৪০°C অসম্ভব।"
+   ]
+  },
+  {
+   "heading": "কেন এই আলোচনা",
+   "paragraphs": [
+    "প্রশান্ত মহাসাগরের জল গরম হয়ে তৈরি হওয়া এল নিনো এবার খুব শক্তিশালী। এটি ১৯৯৭-৯৮ ও ২০১৫-১৬-র চেয়েও জোরালো হতে পারে।",
+    "ম্যাক্স প্লাঙ্ক ইনস্টিটিউটের এক গবেষকের মতে, এর ফলে জানুয়ারি থেকে মধ্য ইউরোপে তীব্র ঠান্ডা হাওয়ার সম্ভাবনা বাড়তে পারে।"
+   ]
+  },
+  {
+   "heading": "আসল কথা",
+   "paragraphs": [
+    "এল নিনো ইউরোপকে পরোক্ষভাবেই প্রভাবিত করে। বড় আবহাওয়া মডেলগুলো এখন এই শীত মৃদু থাকার দিকেই ইঙ্গিত দিচ্ছে।",
+    "জার্মান আবহাওয়া দফতর সতর্ক করেছে, দীর্ঘমেয়াদি পূর্বাভাস খুবই অনিশ্চিত।"
+   ]
+  }
+ ],
+ "slug": "2026-12-02-germany-winter-cold",
+ "lang": "bn",
+ "category": "science",
+ "date": "2026-12-02T07:04+00:00",
+ "sources": [
+  {
+   "title": "Minus 40 Grad in Deutschland? Wie kalt es bei uns wirklich werden kann",
+   "link": "https://www.daswetter.com/nachrichten/vorhersage/minus-40-grad-in-deutschland-wie-kalt-es-bei-uns-wirklich-werden-kann-und-welche-rolle-der-monster-el-nino-spielt.html",
+   "source": "Meteored / daswetter.com"
+  },
+  {
+   "title": "How will the 'super El Niño' affect winter weather in Germany?",
+   "link": "https://www.thelocal.de/20261014/how-will-the-super-el-nino-affect-winter-weather-in-germany",
+   "source": "The Local"
+  },
+  {
+   "title": "Latest news bulletin, 2 December 2026",
+   "link": "https://www.euronews.com/video/2026/12/02/latest-news-bulletin-december-2nd-2026-morning",
+   "source": "Euronews"
+  }
+ ]
+}

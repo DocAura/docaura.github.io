@@ -1,0 +1,78 @@
+{
+ "topic": "AI হার্ট অ্যাটাক ঝুঁকি পরীক্ষা CaRi-Heart",
+ "kicker": "স্বাস্থ্য প্রযুক্তি",
+ "title": "১০ বছর আগেই হার্ট অ্যাটাকের ঝুঁকি বলবে AI। এই স্ক্যান কারা পাবেন?",
+ "description": "হার্ট CT স্ক্যান দেখে ১০ বছর আগে হার্ট অ্যাটাকের ঝুঁকি জানায় CaRi-Heart AI, অনুমোদন দিল NHS। কারা পাবেন, কীভাবে কাজ করে?",
+ "tldr": [
+  "২ ডিসেম্বর ২০২৬ ইংল্যান্ডে NHS-এর জন্য AI টুল CaRi-Heart সুপারিশ করেছে NICE।",
+  "CT স্ক্যানে হৃদ্‌ধমনির চারপাশের প্রদাহ দেখে এটি ১০ বছরের ঝুঁকির স্কোর দেয়।",
+  "বুকে ব্যথার পর হার্ট CT করানো প্রাপ্তবয়স্কদের জন্য, আলাদা করে বুক করার পরীক্ষা নয়।"
+ ],
+ "tags": [
+  "হার্ট অ্যাটাক",
+  "স্বাস্থ্যে AI",
+  "CaRi-Heart",
+  "NHS",
+  "হৃদ্‌স্বাস্থ্য"
+ ],
+ "sections": [
+  {
+   "heading": "এই AI পরীক্ষা কারা পাবেন?",
+   "paragraphs": [
+    "বুকে ব্যথার পর যাঁদের হার্ট CT স্ক্যান হয়, ইংল্যান্ডের সেই রোগীরা। দ্য গার্ডিয়ান জানিয়েছে, ২ ডিসেম্বর স্বাস্থ্য সংস্থা NICE এটি সুপারিশ করেছে।",
+    "নির্মাতা সংস্থা Caristo-র মতে, করোনারি ধমনির রোগের পরীক্ষা চলা ৩০ থেকে ৮০ বছরের প্রাপ্তবয়স্করা এর আওতায় পড়বেন।",
+    "এটি আলাদা করে বুক করা যায় না। ডাক্তার আগেই যে স্ক্যান করিয়েছেন, AI সেটিই বিশ্লেষণ করে।"
+   ]
+  },
+  {
+   "heading": "স্ক্যান কীভাবে ১০ বছর আগে দেখে",
+   "paragraphs": [
+    "সাধারণ হার্ট CT দেখায় ধমনি সরু হয়েছে কি না। কিন্তু প্রদাহযুক্ত ধমনি পরিষ্কার দেখালেও বিপজ্জনক হতে পারে।",
+    "CaRi-Heart হৃদ্‌ধমনির চারপাশের চর্বিতে প্রদাহ মাপে। তারপর হৃদ্‌রোগে মৃত্যুর ১০ বছরের ব্যক্তিগত ঝুঁকি জানায়।",
+    "দ্য গার্ডিয়ান জানিয়েছে, প্রায় ৮০% হার্ট CT স্ক্যানে বড় কোনো বাধা দেখা যায় না। তবু তাঁদের প্রায় ৩% পরে হার্ট অ্যাটাকের শিকার হন।"
+   ]
+  },
+  {
+   "heading": "সিদ্ধান্তের পেছনের সংখ্যা",
+   "paragraphs": [
+    "অক্সফোর্ড বিশ্ববিদ্যালয়ের তথ্য অনুযায়ী, প্রতি ৫,০০০ স্ক্যানে ১২৯টি হৃদ্‌রোগে মৃত্যু ও ৯৬টি হার্ট অ্যাটাক কমতে পারে।",
+    "ইংল্যান্ডে বছরে প্রায় ৩ লাখ হার্ট CT স্ক্যান হয়। সেই হিসেবে প্রায় ৭,৭৪০টি মৃত্যু কমতে পারে। এগুলো অনুমান, রোগীরা চিকিৎসা মানলে তবেই সম্ভব।",
+    "১,৬০০ জনের ওপর NHS ইংল্যান্ডের সমীক্ষায় প্রায় অর্ধেক মানুষ স্ট্যাটিন শুরু করেন বা ডোজ বাড়ান। Securities.io জানিয়েছে, NICE-এর মডেলে প্রতি বিশ্লেষণের খরচ প্রায় £৭০০।"
+   ]
+  },
+  {
+   "heading": "ডাক্তারদের উচ্ছ্বাস, আর একটি শর্ত",
+   "paragraphs": [
+    "আগে যে সতর্কসংকেত চোখেই পড়ত না, এটি সেগুলো খুঁজে দেয়, বলেছেন নির্মাতা দলের প্রধান অক্সফোর্ডের অধ্যাপক চারালাম্বোস অ্যান্টোনিয়াডেস।",
+    "ব্রিটিশ হার্ট ফাউন্ডেশনের অধ্যাপক ব্রায়ান উইলিয়ামস একে \"দারুণ উৎসাহব্যঞ্জক\" বলেছেন।",
+    "শর্ত হলো, নিয়মিত অর্থায়ন শুধু বড় বাধাহীন স্ক্যানের জন্য। বাধা থাকা স্ক্যানে আরও প্রমাণ জোগাড়ের জন্য তিন বছর ব্যবহারের অনুমতি দিয়েছে NICE। বুকে ব্যথা হলে আগে ডাক্তার দেখান।"
+   ]
+  }
+ ],
+ "slug": "2026-12-02-nhs-ai-heart-attack-risk-cari-heart",
+ "lang": "bn",
+ "category": "science",
+ "date": "2026-12-02T12:40+00:00",
+ "sources": [
+  {
+   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance (The Guardian report)",
+   "link": "https://finwire.io/news/world-news/nhs-patients-in-england-to-be-offered-ai-test-that-can-predict-heart-attacks-a-decade-in-advance",
+   "source": "Finwire / The Guardian"
+  },
+  {
+   "title": "Caristo Announces NICE Recommendation for NHS-Funded CaRi-Heart Use",
+   "link": "https://www.securities.io/caristo-announces-nice-recommendation-for-nhs-funded-cari-heart-use/",
+   "source": "Securities.io"
+  },
+  {
+   "title": "NICE Recommends CaRi-Heart AI to Find Hidden Heart Risk",
+   "link": "https://particle.news/story/nice-recommends-cariheart-ai-to-find-hidden-heart-risk",
+   "source": "Particle (summarising The Independent and Caristo)"
+  },
+  {
+   "title": "Groundbreaking AI technology that predicts heart attack risk approved for NHS use",
+   "link": "https://www.rdm.ox.ac.uk/news/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use",
+   "source": "University of Oxford, Radcliffe Department of Medicine"
+  }
+ ]
+}

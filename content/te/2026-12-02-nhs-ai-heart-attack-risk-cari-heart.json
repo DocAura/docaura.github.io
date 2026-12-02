@@ -1,0 +1,78 @@
+{
+ "topic": "AI గుండెపోటు ముప్పు పరీక్ష CaRi-Heart",
+ "kicker": "ఆరోగ్య టెక్",
+ "title": "10 ఏళ్ల ముందే గుండెపోటు ముప్పు చెప్పే AI. ఈ స్కాన్ ఎవరికి?",
+ "description": "గుండె CT స్కాన్ చూసి 10 ఏళ్ల ముందే గుండెపోటు ముప్పు అంచనా వేసే CaRi-Heart AIకి NHS ఆమోదం. ఎవరికి, ఎలా పనిచేస్తుంది?",
+ "tldr": [
+  "డిసెంబర్ 2, 2026న ఇంగ్లాండ్‌లో NHS వాడకానికి NICE, CaRi-Heart AIని సిఫార్సు చేసింది.",
+  "CT స్కాన్‌లో గుండె ధమనుల చుట్టూ వాపును గుర్తించి 10 ఏళ్ల ముప్పు స్కోర్ ఇస్తుంది.",
+  "ఛాతీ నొప్పితో గుండె CT చేయించుకునే పెద్దలకే ఇది, విడిగా బుక్ చేసుకునే పరీక్ష కాదు."
+ ],
+ "tags": [
+  "గుండెపోటు",
+  "ఆరోగ్యంలో AI",
+  "CaRi-Heart",
+  "NHS",
+  "గుండె ఆరోగ్యం"
+ ],
+ "sections": [
+  {
+   "heading": "ఈ AI పరీక్ష ఎవరికి అందుతుంది?",
+   "paragraphs": [
+    "ఛాతీ నొప్పి తర్వాత గుండె CT స్కాన్ చేయించుకునే ఇంగ్లాండ్ రోగులకు. డిసెంబర్ 2న ఆరోగ్య సంస్థ NICE ఈ AIని సిఫార్సు చేసిందని ది గార్డియన్ తెలిపింది.",
+    "కరోనరీ ఆర్టరీ వ్యాధి కోసం పరీక్షలు చేయించుకునే 30 నుంచి 80 ఏళ్ల పెద్దలకు ఇది వర్తిస్తుందని తయారీ సంస్థ Caristo చెప్పింది.",
+    "దీన్ని విడిగా బుక్ చేసుకోలేరు. డాక్టర్ ఇప్పటికే చేయించిన స్కాన్‌నే ఈ AI చదువుతుంది."
+   ]
+  },
+  {
+   "heading": "స్కాన్ 10 ఏళ్ల ముందు ఎలా చూస్తుంది?",
+   "paragraphs": [
+    "మామూలు గుండె CT ధమనులు ఇరుకయ్యాయా లేదా అని మాత్రమే చూపిస్తుంది. కానీ వాపు ఉన్న ధమనులు బాగానే కనిపించినా ప్రమాదకరం కావచ్చు.",
+    "CaRi-Heart గుండె ధమనుల చుట్టూ ఉన్న కొవ్వులో వాపును కొలుస్తుంది. తర్వాత గుండె జబ్బుతో మరణించే 10 ఏళ్ల వ్యక్తిగత ముప్పును చెబుతుంది.",
+    "దాదాపు 80% గుండె CT స్కాన్లలో పెద్ద అడ్డంకి కనిపించదని ది గార్డియన్ తెలిపింది. అయినా వారిలో సుమారు 3% మందికి తర్వాత గుండెపోటు వస్తుంది."
+   ]
+  },
+  {
+   "heading": "నిర్ణయం వెనుక సంఖ్యలు",
+   "paragraphs": [
+    "ఆక్స్‌ఫర్డ్ యూనివర్సిటీ డేటా ప్రకారం, ప్రతి 5,000 స్కాన్లకు 129 గుండె మరణాలు, 96 గుండెపోట్లు తగ్గవచ్చు.",
+    "ఇంగ్లాండ్‌లో ఏటా సుమారు 3 లక్షల గుండె CT స్కాన్లు జరుగుతాయి. ఆ లెక్కన సుమారు 7,740 మరణాలు తగ్గవచ్చు. ఇవి అంచనాలే, రోగులు చికిత్స పాటిస్తేనే ఫలితం.",
+    "1,600 మందిపై NHS ఇంగ్లాండ్ అధ్యయనంలో సుమారు సగం మంది స్టాటిన్ మొదలుపెట్టారు లేదా డోస్ పెంచారు. NICE మోడల్‌లో ఒక్కో విశ్లేషణ ఖర్చు సుమారు £700 అని Securities.io తెలిపింది."
+   ]
+  },
+  {
+   "heading": "డాక్టర్ల ఉత్సాహం, ఒక షరతు",
+   "paragraphs": [
+    "ఇంతకుముందు కనిపించని హెచ్చరిక సంకేతాలను ఇది పట్టుకుంటుందని, దీన్ని అభివృద్ధి చేసిన ఆక్స్‌ఫర్డ్ ప్రొఫెసర్ చారాలాంబోస్ ఆంటోనియాడెస్ అన్నారు.",
+    "బ్రిటిష్ హార్ట్ ఫౌండేషన్ ప్రొఫెసర్ బ్రయాన్ విలియమ్స్ దీన్ని \"ఎంతో ఉత్సాహం కలిగించేది\" అన్నారు.",
+    "షరతు ఏంటంటే, సాధారణ నిధులు పెద్ద అడ్డంకి లేని స్కాన్లకే. అడ్డంకి ఉన్న స్కాన్లకు మరిన్ని ఆధారాల కోసం మూడేళ్ల పాటు వాడేందుకు NICE అనుమతించింది. ఛాతీ నొప్పి ఉంటే ముందు డాక్టర్‌ను కలవండి."
+   ]
+  }
+ ],
+ "slug": "2026-12-02-nhs-ai-heart-attack-risk-cari-heart",
+ "lang": "te",
+ "category": "science",
+ "date": "2026-12-02T12:40+00:00",
+ "sources": [
+  {
+   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance (The Guardian report)",
+   "link": "https://finwire.io/news/world-news/nhs-patients-in-england-to-be-offered-ai-test-that-can-predict-heart-attacks-a-decade-in-advance",
+   "source": "Finwire / The Guardian"
+  },
+  {
+   "title": "Caristo Announces NICE Recommendation for NHS-Funded CaRi-Heart Use",
+   "link": "https://www.securities.io/caristo-announces-nice-recommendation-for-nhs-funded-cari-heart-use/",
+   "source": "Securities.io"
+  },
+  {
+   "title": "NICE Recommends CaRi-Heart AI to Find Hidden Heart Risk",
+   "link": "https://particle.news/story/nice-recommends-cariheart-ai-to-find-hidden-heart-risk",
+   "source": "Particle (summarising The Independent and Caristo)"
+  },
+  {
+   "title": "Groundbreaking AI technology that predicts heart attack risk approved for NHS use",
+   "link": "https://www.rdm.ox.ac.uk/news/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use",
+   "source": "University of Oxford, Radcliffe Department of Medicine"
+  }
+ ]
+}

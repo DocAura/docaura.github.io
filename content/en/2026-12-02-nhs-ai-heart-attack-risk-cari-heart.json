@@ -1,0 +1,79 @@
+{
+ "topic": "AI heart attack risk test CaRi-Heart",
+ "kicker": "Health tech",
+ "title": "An AI can spot heart attack risk 10 years early. Who gets the scan?",
+ "description": "NHS approves CaRi-Heart, an AI that reads heart CT scans to predict heart attack risk up to 10 years ahead. Who qualifies and how it works.",
+ "tldr": [
+  "NICE backed the AI tool CaRi-Heart for NHS use in England on December 2, 2026.",
+  "It spots inflammation around heart arteries on CT scans and gives a 10-year risk score.",
+  "It is for adults who already get a heart CT scan for chest pain, not a test you can book."
+ ],
+ "tags": [
+  "Heart attack",
+  "AI in healthcare",
+  "CaRi-Heart",
+  "NHS",
+  "NICE",
+  "Heart health"
+ ],
+ "sections": [
+  {
+   "heading": "Who will get the AI heart test?",
+   "paragraphs": [
+    "Patients in England who have a heart CT scan after chest pain. On December 2, England's health watchdog NICE recommended the AI tool CaRi-Heart for NHS use, The Guardian reported.",
+    "The guidance covers adults aged 30 to 80 being checked for coronary artery disease, according to Caristo, the company behind it.",
+    "It is not a stand-alone test you can book. The AI reads a scan your doctor has already ordered."
+   ]
+  },
+  {
+   "heading": "How a scan can see 10 years ahead",
+   "paragraphs": [
+    "A normal heart CT shows whether arteries are narrowed. But inflamed arteries can look clear and still be dangerous.",
+    "CaRi-Heart measures inflammation in the fat around the heart's arteries. It then gives a personal 10-year risk of dying from heart disease.",
+    "The Guardian reports that about 80% of heart CT scans show no major narrowing. Yet about 3% of those patients still go on to have a heart attack."
+   ]
+  },
+  {
+   "heading": "The numbers behind the decision",
+   "paragraphs": [
+    "University of Oxford data suggests that for every 5,000 people scanned, there could be 129 fewer heart deaths and 96 fewer heart attacks, The Guardian said.",
+    "England does about 300,000 heart CT scans a year. At that scale, the estimate is roughly 7,740 fewer heart deaths. These are projections, and they depend on patients actually taking the advised treatment.",
+    "In an NHS England study of 1,600 people, about half started a statin or had their dose raised. NICE's model puts the cost at about £700 per analysis, Securities.io reported."
+   ]
+  },
+  {
+   "heading": "Why doctors are excited, and the catch",
+   "paragraphs": [
+    "\"CaRi-Heart can help us to find hidden warning signs where previously they were invisible,\" said Prof Charalambos Antoniades of Oxford, who led its development.",
+    "Prof Bryan Williams of the British Heart Foundation called it \"hugely exciting\".",
+    "The catch: routine funding is for scans with no major narrowing. For scans that do show narrowing, NICE allows NHS use for three years while more evidence is gathered. If you have chest pain, see a doctor first."
+   ]
+  }
+ ],
+ "slug": "2026-12-02-nhs-ai-heart-attack-risk-cari-heart",
+ "lang": "en",
+ "category": "science",
+ "date": "2026-12-02T12:40+00:00",
+ "sources": [
+  {
+   "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance (The Guardian report)",
+   "link": "https://finwire.io/news/world-news/nhs-patients-in-england-to-be-offered-ai-test-that-can-predict-heart-attacks-a-decade-in-advance",
+   "source": "Finwire / The Guardian"
+  },
+  {
+   "title": "Caristo Announces NICE Recommendation for NHS-Funded CaRi-Heart Use",
+   "link": "https://www.securities.io/caristo-announces-nice-recommendation-for-nhs-funded-cari-heart-use/",
+   "source": "Securities.io"
+  },
+  {
+   "title": "NICE Recommends CaRi-Heart AI to Find Hidden Heart Risk",
+   "link": "https://particle.news/story/nice-recommends-cariheart-ai-to-find-hidden-heart-risk",
+   "source": "Particle (summarising The Independent and Caristo)"
+  },
+  {
+   "title": "Groundbreaking AI technology that predicts heart attack risk approved for NHS use",
+   "link": "https://www.rdm.ox.ac.uk/news/groundbreaking-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use",
+   "source": "University of Oxford, Radcliffe Department of Medicine"
+  }
+ ]
+}

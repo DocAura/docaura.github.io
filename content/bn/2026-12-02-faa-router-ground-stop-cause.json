@@ -1,0 +1,77 @@
+{
+ "topic": "FAA গ্রাউন্ড স্টপের কারণ",
+ "kicker": "বিমান যাত্রা",
+ "title": "একটি রাউটারে থমকে গেল আমেরিকার বিমান, বাতিল ১৮,০০০। ভুলটা কোথায়?",
+ "description": "FAA প্রধান ব্রায়ান বেডফোর্ড জানালেন, আরকানসাসে রাউটারের ভুল ইনস্টলেশনেই নভেম্বরে ১৮,০০০-এর বেশি ফ্লাইট বাতিল হয়।",
+ "tldr": [
+  "১৩ নভেম্বর আরকানসাসের একটি FAA কেন্দ্রে নতুন রাউটার নেটওয়ার্কে সিগন্যালের বন্যা তৈরি করে।",
+  "তিন দিনে ১৮,০০০-এর বেশি ফ্লাইট বাতিল, প্রায় ১৫ লাখ যাত্রী ভোগান্তিতে।",
+  "FAA রাউটার বসানো বন্ধ রেখেছে এবং ৫০.১ বিলিয়ন ডলার চেয়েছে।"
+ ],
+ "tags": [
+  "FAA",
+  "গ্রাউন্ড স্টপ",
+  "ফ্লাইট বাতিল",
+  "এয়ার ট্রাফিক কন্ট্রোল",
+  "আমেরিকা"
+ ],
+ "sections": [
+  {
+   "heading": "কারণ: ভুলভাবে বসানো একটি রাউটার",
+   "paragraphs": [
+    "১৩ নভেম্বর আমেরিকায় বিমান চলাচলের বড় বিপর্যয় শুরু হয়েছিল একটি রাউটার থেকে। ১ ডিসেম্বর মার্কিন সংসদের একটি উপকমিটিতে এ কথা বলেন FAA প্রধান ব্রায়ান বেডফোর্ড।",
+    "তিনি একে আরকানসাসের এল ডোরাডোর একটি FAA কেন্দ্রে নতুন যন্ত্রের \"খারাপ ইনস্টলেশন\" বলেছেন। তাঁর মতে, এটি এখনও প্রাথমিক সিদ্ধান্ত।"
+   ]
+  },
+  {
+   "heading": "ছোট ত্রুটি কীভাবে সারা দেশে ছড়াল",
+   "paragraphs": [
+    "বেডফোর্ড জানান, একজন টেকনিশিয়ান ২১ অক্টোবর প্রথম রাউটারটি বসানোর চেষ্টা করেন। সেই চেষ্টা ব্যর্থ হয়।",
+    "১৩ নভেম্বর আবার চেষ্টা হয়। মূল ফাইবার লাইনে ত্রুটি থাকায় রাউটার নিজেকে চালু করতে পারেনি।",
+    "জোর করে বসাতে গিয়ে ব্যাকআপ তামার লাইনে একের পর এক সমস্যা তৈরি হয়। বেডফোর্ডের ভাষায়, নেটওয়ার্কে সিগন্যালের \"ঝড়\" ওঠে।",
+    "WJLA জানিয়েছে, ১৭টি এয়ার ট্রাফিক কন্ট্রোল কেন্দ্রে রাডার ও যোগাযোগ ব্যাহত হয়। প্রায় পাঁচ ঘণ্টা দেশজুড়ে প্রায় সব উড়ান বন্ধ ছিল।"
+   ]
+  },
+  {
+   "heading": "দায় কার?",
+   "paragraphs": [
+    "ঠিকাদার সংস্থা L3Harris একটু অন্য কথা বলছে। তাদের দাবি, দুই ধরনের রাউটারের মধ্যে মিল ছিল না।",
+    "সংস্থাটির মতে, সাম্প্রতিক তামা থেকে ফাইবারে বদল সমস্যা বাড়িয়েছে। তারা রাউটার নির্মাতার কাছে সফটওয়্যার সংশোধন চেয়েছে।"
+   ]
+  },
+  {
+   "heading": "যাত্রীদের জন্য কেন জরুরি",
+   "paragraphs": [
+    "রয়টার্সের তথ্যে, তিন দিনে ১৮,০০০-এর বেশি ফ্লাইট বাতিল হয়, প্রায় ১৫ লাখ যাত্রী ক্ষতিগ্রস্ত হন। ৯/১১-এর পর এটিই দীর্ঘতম দেশব্যাপী গ্রাউন্ড স্টপ।",
+    "১৭ নভেম্বর থেকে FAA রাউটার বসানো বন্ধ রেখেছে। সরকার এয়ার ট্রাফিক ব্যবস্থা উন্নত করতে কংগ্রেসের কাছে ৫০.১ বিলিয়ন ডলার চাইছে।",
+    "আগেই ১২.৫ বিলিয়ন ডলার মঞ্জুর হয়েছে, তাই কয়েকজন আইনপ্রণেতা নতুন দাবি নিয়ে প্রশ্ন তুলেছেন।"
+   ]
+  }
+ ],
+ "slug": "2026-12-02-faa-router-ground-stop-cause",
+ "lang": "bn",
+ "category": "tech",
+ "date": "2026-12-02T21:35+00:00",
+ "sources": [
+  {
+   "title": "FAA chief says 'bad installation' of router led to nationwide ground stop",
+   "link": "https://abcnews.com/US/faa-chief-bad-installation-router-led-nationwide-ground/story?id=138570563",
+   "source": "ABC News"
+  },
+  {
+   "title": "L3Harris says router incompatibility caused FAA nationwide ground stop",
+   "link": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop",
+   "source": "Fox Business"
+  },
+  {
+   "title": "FAA chief grilled on Capitol Hill over November nationwide ground stop",
+   "link": "https://wjla.com/news/local/faa-chief-grilled-capitol-hill-november-nationwide-ground-stop-federal-aviation-administration-lawmakers-air-traffic-control-technical-failure-arkansas-bryan-bedford-testified-sean-duffy",
+   "source": "WJLA"
+  },
+  {
+   "title": "FAA chief blames 'bad installation' of router for the nationwide ground stop that canceled 18,000 flights",
+   "link": "https://www.yahoo.com/news/us/article/faa-chief-blames-bad-installation-of-router-for-the-nationwide-ground-stop-that-canceled-18000-flights-184544144.html",
+   "source": "Yahoo News"
+  }
+ ]
+}

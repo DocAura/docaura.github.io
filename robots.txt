@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://docaura.online/sitemap.xml
+Sitemap: https://docaura.online/trendynews/sitemap.xml

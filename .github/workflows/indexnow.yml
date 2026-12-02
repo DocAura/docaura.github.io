@@ -22,9 +22,13 @@ jobs:
           # Changed pages in this push -> their public URLs (index.html files only)
           git diff --name-only HEAD~1 HEAD -- '*.html' | grep -E '(^|/)index\.html$' | grep -v '^build/' \
             | sed -E 's#index\.html$##' | sed "s#^#$SITE/#" > urls.txt || true
+          # Trendy News articles are plain .html pages, not index.html: submit them too
+          git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'trendynews/*.html' | grep -vE '(^|/)index\.html$' \
+            | sed "s#^#$SITE/#" >> urls.txt || true
           # Full resubmit when asked: run manually, or put [indexnow-all] in the commit message
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || git log -1 --pretty=%B | grep -q '\[indexnow-all\]'; then
             grep -oE '<loc>[^<]+</loc>' sitemap.xml | sed -E 's#</?loc>##g' > urls.txt
+            [ -f trendynews/sitemap.xml ] && grep -oE '<loc>[^<]+</loc>' trendynews/sitemap.xml | sed -E 's#</?loc>##g' >> urls.txt
           fi
           if [ ! -s urls.txt ]; then echo "No page changes to submit"; exit 0; fi
           echo "Pages to submit:"; cat urls.txt

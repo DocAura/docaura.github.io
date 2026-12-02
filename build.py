@@ -290,8 +290,11 @@ def img(a):
     return f'/img/{a["slug"]}.jpg' if os.path.exists(os.path.join(SRC, "img", a["slug"] + ".jpg")) else ""
 
 
+SHOW_IMAGES = False  # pictures are used only as share previews (og:image), not shown on pages
+
+
 def thumb(a, cls="thumb", lazy=True):
-    u = img(a)
+    u = img(a) if SHOW_IMAGES else ""
     if not u:
         return ""
     return (f'<img class="{cls}" src="{u}" alt="{E(a["title"])}" width="1200" height="675"'
@@ -383,7 +386,7 @@ def build():
                 f'<span class="kicker">{E(a.get("kicker", ""))}</span><h1>{E(a["title"])}</h1>'
                 f'<p class="dek">{E(a["description"])}</p><div class="meta">{stamp(a)}'
                 + (f" · {L(a['lang'],'also')} {others}" if others else "") + f'</div></header>'
-                + (f'<figure class="fig">{thumb(a, "hero", False)}<figcaption>{E(L(a["lang"], "illus"))}</figcaption></figure>' if img(a) else "")
+                + (f'<figure class="fig">{thumb(a, "hero", False)}<figcaption>{E(L(a["lang"], "illus"))}</figcaption></figure>' if img(a) and SHOW_IMAGES else "")
                 + f'{tldr}'
                 f'<div class="body">{sections}</div>'
                 f'<div class="share"><a class="wa" href="{wa}" target="_blank" rel="noopener">{L(a["lang"],"wa")}</a>'

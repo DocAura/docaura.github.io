@@ -1,0 +1,72 @@
+{
+  "topic": "US Supreme Court AR-15 ban case, Connecticut and Cook County, Second Amendment, common use test",
+  "kicker": "US Supreme Court",
+  "title": "AR-15 bans in 11 states face the Supreme Court. Which way is it leaning?",
+  "description": "The US Supreme Court heard challenges to AR-15 bans in Connecticut and Cook County. Here is how the justices leaned and when a ruling may come.",
+  "tldr": [
+    "On December 2, the US Supreme Court heard two challenges to bans on AR-15-style rifles, in Connecticut and Cook County, Illinois.",
+    "Most conservative justices sounded doubtful about the bans. The three liberal justices seemed ready to uphold them.",
+    "A ruling is due before the term ends next summer. It could affect bans in other states too."
+  ],
+  "tags": [
+    "AR-15",
+    "Supreme Court",
+    "Second Amendment",
+    "gun laws",
+    "assault weapons ban"
+  ],
+  "sections": [
+    {
+      "heading": "Which way is the court leaning?",
+      "paragraphs": [
+        "Most observers say the court leans toward striking the bans down, but it is not certain.",
+        "Reason reported that Justices Thomas, Alito, Kavanaugh, Gorsuch and Barrett seemed inclined to side with the challengers. Chief Justice Roberts gave fewer clues.",
+        "SCOTUSblog called the court \"divided.\" The three liberal justices, Sotomayor, Kagan and Jackson, appeared ready to keep the bans."
+      ]
+    },
+    {
+      "heading": "What is the case about?",
+      "paragraphs": [
+        "Two cases were heard together on Wednesday, December 2. One challenges a 1993 ban in Cook County, Illinois. The other challenges Connecticut's ban, passed after the 2012 Sandy Hook school shooting.",
+        "According to Yahoo News, AR-15-style rifles are banned in 11 states and Washington, D.C. A ruling against the bans could put those laws in doubt as well."
+      ]
+    },
+    {
+      "heading": "The key question: 'common use'",
+      "paragraphs": [
+        "In 2008, the court said the Second Amendment protects guns in common use, but not \"dangerous and unusual\" weapons.",
+        "Challengers' lawyer Peter Patterson said AR-15s are owned by millions of Americans, so they are common. Justice Jackson asked why popularity should decide whether a ban is allowed.",
+        "Justice Gorsuch called the common-use test \"a difficult test.\" Justice Kavanaugh asked why AR-15s are \"unusually dangerous\" when all guns can be dangerous.",
+        "Justice Barrett asked what tools states would still have. She suggested they could \"maybe regulate the heck out of it,\" for example with heavy taxes."
+      ]
+    },
+    {
+      "heading": "When will we know?",
+      "paragraphs": [
+        "No date is set. Big rulings usually arrive months after arguments, and this one is due before the term ends next summer.",
+        "If the bans fall, other states with similar laws may face fresh lawsuits. SCOTUSblog noted that a split ruling could bring more gun cases back to the court soon."
+      ]
+    }
+  ],
+  "slug": "2026-12-03-supreme-court-ar-15-ban-arguments",
+  "lang": "en",
+  "category": "world",
+  "date": "2026-12-03T16:50+00:00",
+  "sources": [
+    {
+      "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+      "link": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Supreme Court scrutinizes AR-15 bans during oral arguments in its latest major gun rights case. Here are the key takeaways.",
+      "link": "https://www.yahoo.com/news/politics/article/supreme-court-scrutinizes-ar-15-bans-in-oral-arguments-on-its-latest-major-gun-rights-case-heres-whats-at-stake-172620316.html",
+      "source": "Yahoo News"
+    },
+    {
+      "title": "The Supreme Court Seems Inclined To Overturn AR-15 Bans",
+      "link": "https://reason.com/2026/12/02/the-supreme-court-seems-inclined-to-overturn-ar-15-bans/",
+      "source": "Reason"
+    }
+  ]
+}

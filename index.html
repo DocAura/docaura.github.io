@@ -15,9 +15,9 @@
 <link rel="apple-touch-icon" href="./assets/img/icon-192.png">
 <link rel="preload" href="./assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/css/style.css?v=7674972b">
+<link rel="stylesheet" href="./assets/css/style.css?v=c15a9f9e">
 <script src="./assets/js/site-config.js?v=c9de405a"></script>
-<script src="./assets/js/common.js?v=c555a6a3" data-root="./" defer></script>
+<script src="./assets/js/common.js?v=61b8668a" data-root="./" defer></script>
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"*.pdf"}},{"not":{"selector_matches":"[download],[target=_blank],[data-no-prerender]"}}]},"eagerness":"moderate"}]}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="81420a94-b2f4-4b47-b861-67197601c20c" data-domains="docaura.online"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "DocAura", "url": "https://docaura.online/", "inLanguage": ["en", "hi"]}, {"@context": "https://schema.org", "@type": "Organization", "name": "DocAura", "url": "https://docaura.online/", "logo": "https://docaura.online/assets/img/icon-512.png", "email": "hello@docaura.online", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "hello@docaura.online", "availableLanguage": ["English", "Hindi"]}}]</script>
@@ -52,6 +52,11 @@
     <input id="find" type="search" autocomplete="off" placeholder="photo 20KB, PDF, EMI…">
     <button class="btn" type="submit"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg> Find</button>
   </form>
+  <div class="totals" data-totals hidden aria-live="polite">
+    <div class="tot"><span class="tot-ic" aria-hidden="true">👀</span><b data-k="visits">0</b><small>visits</small></div>
+    <div class="tot"><span class="tot-ic" aria-hidden="true">📄</span><b data-k="views">0</b><small>pages viewed</small></div>
+    <div class="tot"><span class="tot-ic" aria-hidden="true">⬇️</span><b data-k="downloads">0</b><small>files downloaded</small></div>
+  </div>
 </div></div></section>
 
 <section class="section" aria-labelledby="resume-h"><div class="wrap">
@@ -101,6 +106,7 @@
 <footer class="site-footer"><div class="wrap"><div class="card">
   <span style="font-size:21px">Doc<strong>Aura</strong> · Give your files aura.</span>
   <nav aria-label="Footer"><a href="./resume-examples/">Resume examples</a><a href="./resume-templates/">Resume templates</a><a href="./guides/">Guides</a><a href="./about/">About</a><a href="./privacy/">Privacy</a><a href="./contact/">Contact</a><a href="./terms/">Terms</a><a href="./app/DocAura.apk" download>Android app</a><a href="./support/">☕ Support us</a></nav>
+  <p class="totals-mini" data-totals-mini hidden></p>
   <small>© 2026 DocAura · <a href="./contact/">hello@docaura.online</a> · Your files are processed on your own device and are never uploaded.</small>
 </div></div></footer>
 <script src="./assets/js/home.js?v=c9ba8c2a" defer></script>

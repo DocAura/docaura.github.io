@@ -302,6 +302,36 @@
     if (SK.track) SK.track('thanks-shown');
   };
 
+
+  // Lifetime counters (visits, pages viewed, downloads) from our own anonymous stats service
+  (function () {
+    var big = document.querySelector('[data-totals]'), mini = document.querySelector('[data-totals-mini]');
+    if ((!big && !mini) || !CFG.statsUrl || !window.fetch) return;
+    var hi = (document.documentElement.lang || '').indexOf('hi') === 0;
+    fetch(CFG.statsUrl + '/api/totals', { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
+      if (!t || !(t.views > 0)) return;
+      var fmt = function (n) { return Math.round(n).toLocaleString('en-IN'); };
+      if (mini) {
+        mini.textContent = hi ? ('अब तक ' + fmt(t.visits) + ' विज़िट · ' + fmt(t.downloads) + ' फ़ाइलें डाउनलोड')
+                              : (fmt(t.visits) + ' visits · ' + fmt(t.views) + ' pages viewed · ' + fmt(t.downloads) + ' files downloaded so far');
+        mini.hidden = false;
+      }
+      if (!big) return;
+      big.hidden = false;
+      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      big.querySelectorAll('b[data-k]').forEach(function (el) {
+        var end = Number(t[el.getAttribute('data-k')]) || 0;
+        if (reduce) { el.textContent = fmt(end); return; }
+        var t0 = performance.now(), dur = 1600;
+        (function step(now) {
+          var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+          el.textContent = fmt(end * e);
+          if (k < 1) requestAnimationFrame(step);
+        })(t0);
+      });
+    }).catch(function () {});
+  })();
+
   // Drop zone: el = .drop element containing <input type=file>
   SK.drop = function (el, onFiles) {
     var input = el.querySelector('input[type=file]');

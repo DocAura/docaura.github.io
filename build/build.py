@@ -166,6 +166,7 @@ def footer_en(r):
     return '''<footer class="site-footer"><div class="wrap"><div class="card">
   <span style="font-size:21px">%(b1)s<strong>%(b2)s</strong> · %(tag)s</span>
   <nav aria-label="Footer"><a href="%(r)sresume-examples/">Resume examples</a><a href="%(r)sresume-templates/">Resume templates</a><a href="%(r)sguides/">Guides</a><a href="%(r)sabout/">About</a><a href="%(r)sprivacy/">Privacy</a><a href="%(r)scontact/">Contact</a><a href="%(r)sterms/">Terms</a><a href="%(r)sapp/DocAura.apk" download>Android app</a>%(sup)s</nav>
+  <p class="totals-mini" data-totals-mini hidden></p>
   <small>© %(y)s %(brand)s · <a href="%(r)scontact/">hello@docaura.online</a> · Your files are processed on your own device and are never uploaded.</small>
 </div></div></footer>''' % dict(r=r, b1=BRAND['name_light'], b2=BRAND['name_bold'], brand=BRAND['name'], y=year, sup=('<a href="%ssupport/">☕ Support us</a>' % r) if SUPPORT_ON else '', tag=html.escape(BRAND.get('tagline', 'free tools for everyone')))
 

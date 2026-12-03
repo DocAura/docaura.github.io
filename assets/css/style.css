@@ -709,3 +709,11 @@ img { image-rendering: auto; }
 @keyframes thx-steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-8px); } }
 @keyframes thx-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 @media (prefers-reduced-motion: reduce) { .thx-head, .thx-tail, .thx-eyes, .thx-steam, .thx-hearts, .sup-chip-ic { animation: none; } .thx-card { transition: none; } }
+
+/* ---------- Lifetime counters ---------- */
+.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+.tot { background: rgba(255,255,255,.75); border-radius: var(--r-sm); padding: 12px 8px; text-align: center; box-shadow: var(--clay); }
+.tot-ic { display: block; font-size: 1.3em; }
+.tot b { display: block; font-size: 1.35em; color: var(--indigo); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.tot small { color: var(--muted); font-size: .72em; }
+.totals-mini { margin: 4px 0 8px; font-size: .8em; color: var(--muted); }

@@ -187,6 +187,9 @@ def tool_grid(r, exclude=None):
     out = []
     for g, label in GROUPS:
         cards = [tool_card(t, r) for t in TOOLS if t['group'] == g and t['slug'] != exclude]
+        if cards and g == GROUPS[-1][0] and SUPPORT_ON and exclude is None:
+            cards.append('<a class="tool sup-tool" href="%ssupport/" data-g="%s" data-pop="1" data-keys="support chai coffee donate tip" data-track="support-grid">'
+                         '<span class="ic sup-ic">%s</span><span class="t">Buy me a chai ☕</span><span class="d">Loved DocAura? Keep it free for everyone. Any amount, no pressure. 💜</span></a>' % (r, g, CHAI_SVG))
         if cards: out.append('<h3 class="grid-h">%s</h3>' % label + ''.join(cards))
     chips = ''.join('<button type="button" class="chip-btn" data-chip="%s" aria-pressed="false">%s</button>' % (k, v) for k, v in CHIPS)
     return ('<div class="chip-row" id="tool-chips" role="toolbar" aria-label="Tool categories" hidden>%s</div>' % chips +

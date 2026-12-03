@@ -737,3 +737,7 @@ img { image-rendering: auto; }
 @media (hover: hover) { .tool:hover, .guide-card:hover { transform: translateY(-3px); } }
 .section { content-visibility: auto; contain-intrinsic-size: auto 600px; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .btn, .tool, .guide-card { transition: none; } }
+
+/* Ad label only once an ad has actually loaded (no empty "Advertisement" text) */
+.ad-slot .ad-label { display: none; }
+.ad-slot:has(ins[data-ad-status="filled"]) .ad-label { display: block; }

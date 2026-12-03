@@ -16,7 +16,7 @@
     chips.querySelectorAll('.chip-btn').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-chip') === k ? 'true' : 'false'); });
   }
   if (chips && grid) {
-    chips.hidden = false; setChip(location.hash === '#tools' ? 'all' : 'pop');
+    chips.hidden = false; setChip('all');
     window.addEventListener('hashchange', function () { if (location.hash === '#tools') setChip('all'); });
     chips.addEventListener('click', function (e) { var b = e.target.closest('.chip-btn'); if (b) { input.value = ''; filter(); setChip(b.getAttribute('data-chip')); } });
   }

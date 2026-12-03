@@ -538,6 +538,7 @@ def tool_shell(meta, body, r):
   <div class="tool-head"><a class="back" href="%(home)s" aria-label="%(backl)s">%(back)s</a><h1>%(h1)s</h1></div>
   <p class="tool-sub">%(sub)s</p>
   <p class="promise">%(promise)s</p>
+  %(chip)s
   %(ps)s
   %(body)s
   %(support)s
@@ -551,7 +552,7 @@ def tool_shell(meta, body, r):
 </main>''' % dict(r=r, home=(r + 'hi/') if hi else r, backl=HI.UI['back'] if hi else 'Back to all tools',
                   promise=''.join('<span>%s %s</span>' % (icon('check', 18, '#1D6B45', 3), t) for t in (HI.UI['promise'] if hi else ['No daily limit', 'No watermark', 'No sign-up', 'Files never uploaded'])),
                   otherh=HI.UI['other_h'] if hi else 'Other free tools', back=icon('back', 26, '#3B2D8F', 2.6), h1=meta['h1'], sub=meta.get('sub', ''), ps=ps, body=body, chk=icon('check', 18, '#1D6B45', 3), guide='' if hi else (('<section class="section"><h2>Learn more</h2><div class="guide-grid">' + ''.join('<a class="guide-card" href="%s%s/"><span class="g-tag">Guide</span><b>%s</b><span>%s</span></a>' % (r, g['slug'], html.escape(g['h1']), html.escape(g['desc'])) for g in GUIDES if g.get('cta') == gslug) + '</div></section>') if any(g.get('cta') == gslug for g in GUIDES) else ''),
-                  support=support_html(r, 'after', meta.get('lang', 'en')), sizes=size_links(r, meta) + variant_links(r, meta), video='' if hi else video_html(slug), howto=meta.get('howto_html', ''), faq=faq_html(meta.get('faq'), meta.get('lang', 'en')),
+                  support=support_html(r, 'after', meta.get('lang', 'en')), chip=sup_chip(r, hi), sizes=size_links(r, meta) + variant_links(r, meta), video='' if hi else video_html(slug), howto=meta.get('howto_html', ''), faq=faq_html(meta.get('faq'), meta.get('lang', 'en')),
                   related=meta['related_html'] if hi and meta.get('related_html') else related(r, rel_slugs))
 
 ADS_ON = bool(CONFIG.get('adsense_client'))
@@ -657,6 +658,15 @@ def share_html(lang='en'):
             '<button type="button" class="btn btn-light" data-share="copy">%s</button>'
             '<button type="button" class="btn btn-light" data-share="native" hidden>%s</button>'
             '<button type="button" class="btn btn-light" data-install hidden>%s</button></div></aside>') % ((t[0],) + t)
+
+def sup_chip(r, hi=False):
+    """Small, friendly 'buy me a chai' note shown near the top of every tool page."""
+    if not SUPPORT_ON: return ''
+    if hi:
+        return ('<a class="sup-chip" href="%ssupport/" data-track="support-chip"><span class="sup-chip-ic" aria-hidden="true">☕</span>'
+                '<span>हमेशा फ़्री, आप जैसे अच्छे लोगों की वजह से। <b>मुझे एक चाय पिलाएं</b></span></a>') % r
+    return ('<a class="sup-chip" href="%ssupport/" data-track="support-chip"><span class="sup-chip-ic" aria-hidden="true">☕</span>'
+            '<span>Free forever, kept alive by kind people. <b>Buy me a chai</b></span></a>') % r
 
 def support_html(r, kind, lang='en'):
     """kind: 'after' (shown after a download), 'full' (support page), 'home' (home page teaser)."""

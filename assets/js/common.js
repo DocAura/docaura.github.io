@@ -244,12 +244,62 @@
     setTimeout(function () {
       document.querySelectorAll('[data-support-after][hidden]').forEach(function (el) { el.hidden = false; SK.track('support-shown'); });
       document.querySelectorAll('[data-share-after][hidden]').forEach(function (el) { el.hidden = false; });
+      SK.thanks();
     }, 900);
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url; a.download = filename;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+  };
+
+
+  // After a download: a warm thank-you card with our puppy mascot and an optional chai. Once per visit, easy to close.
+  SK.thanks = function () {
+    try { if (sessionStorage.getItem('docaura-thanks')) return; sessionStorage.setItem('docaura-thanks', '1'); } catch (e) {}
+    if (/\/support\/?$/.test(location.pathname) || document.getElementById('thx')) return;
+    var hi = (document.documentElement.lang || '').indexOf('hi') === 0;
+    var upi = document.querySelector('a.sup-upi'), sup = (document.querySelector('a.sup-more, a.sup-chip') || {}).href || '/support/';
+    var mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
+    var href = (upi && mobile) ? upi.getAttribute('href') : sup;
+    var t = hi ? {
+      h: 'आपकी फ़ाइल तैयार है! 🎉',
+      p: 'DocAura को एक इंसान ने भारत में बनाया है, ताकि हर स्टूडेंट और नौकरी ढूँढने वाले को ये टूल्स फ़्री मिलें। कोई वॉटरमार्क नहीं, कोई लॉगिन नहीं। अगर आज इसने आपकी मदद की, तो ₹10 की एक छोटी-सी चाय अगले इंसान के लिए इसे फ़्री रखती है।',
+      b: 'मुझे एक चाय पिलाएं ☕', l: 'अभी नहीं', s: 'पपी भी आपको थैंक यू कहता है 🐶'
+    } : {
+      h: 'Your file is ready! 🎉',
+      p: 'DocAura is made by one person in India so every student and job seeker gets these tools free, with no watermark and no login. If it saved your day, a small chai (even ₹10) keeps it free for the next person.',
+      b: 'Buy me a chai ☕', l: 'Maybe later', s: 'Our little pup says thank you too 🐶'
+    };
+    var pup = '<svg class="thx-pup" viewBox="0 0 160 140" aria-hidden="true">' +
+      '<ellipse cx="80" cy="132" rx="52" ry="6" fill="#3B2D8F" opacity=".12"/>' +
+      '<g class="thx-tail"><path d="M118 96 q22 -6 20 -30" fill="none" stroke="#C8702A" stroke-width="9" stroke-linecap="round"/></g>' +
+      '<ellipse cx="80" cy="100" rx="40" ry="30" fill="#E9A35C"/>' +
+      '<g class="thx-head"><path d="M42 40 q-14 26 6 44 l10 -30z" fill="#9A5420"/><path d="M118 40 q14 26 -6 44 l-10 -30z" fill="#9A5420"/>' +
+      '<circle cx="80" cy="56" r="34" fill="#F2B56E"/><ellipse cx="80" cy="70" rx="18" ry="13" fill="#FFE3C2"/>' +
+      '<g class="thx-eyes"><circle cx="67" cy="52" r="5" fill="#221A5C"/><circle cx="93" cy="52" r="5" fill="#221A5C"/><circle cx="68.5" cy="50.5" r="1.6" fill="#fff"/><circle cx="94.5" cy="50.5" r="1.6" fill="#fff"/></g>' +
+      '<ellipse cx="80" cy="64" rx="6" ry="4.5" fill="#221A5C"/><path d="M73 72 q7 6 14 0" fill="none" stroke="#221A5C" stroke-width="2.4" stroke-linecap="round"/>' +
+      '<ellipse cx="62" cy="66" rx="5" ry="3" fill="#F08DAE" opacity=".7"/><ellipse cx="98" cy="66" rx="5" ry="3" fill="#F08DAE" opacity=".7"/></g>' +
+      '<g class="thx-cup"><rect x="66" y="96" width="28" height="24" rx="5" fill="#fff" stroke="#3B2D8F" stroke-width="2.5"/><rect x="69" y="100" width="22" height="9" rx="2" fill="#C8702A"/>' +
+      '<path d="M94 102 q9 0 9 7 t-9 7" fill="none" stroke="#3B2D8F" stroke-width="2.5"/>' +
+      '<path class="thx-steam" d="M74 90 q-4 -6 0 -12 M86 90 q-4 -6 0 -12" fill="none" stroke="#C9BEEA" stroke-width="3" stroke-linecap="round"/></g>' +
+      '<g class="thx-hearts"><path d="M128 30 c0 -6 8 -6 8 0 c0 -6 8 -6 8 0 c0 6 -8 10 -8 12 c0 -2 -8 -6 -8 -12z" fill="#F08DAE"/>' +
+      '<path d="M20 44 c0 -5 6 -5 6 0 c0 -5 6 -5 6 0 c0 5 -6 8 -6 10 c0 -2 -6 -5 -6 -10z" fill="#C9BEEA"/></g></svg>';
+    var el = document.createElement('div');
+    el.id = 'thx'; el.className = 'thx'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'false'); el.setAttribute('aria-labelledby', 'thx-h');
+    el.innerHTML = '<div class="thx-card"><button type="button" class="thx-x" aria-label="Close">×</button>' + pup +
+      '<h2 id="thx-h">' + t.h + '</h2><p>' + t.p + '</p>' +
+      '<div class="thx-btns"><a class="btn thx-go" href="' + href + '" data-track="support-thanks">' + t.b + '</a>' +
+      '<button type="button" class="thx-later">' + t.l + '</button></div><small>' + t.s + '</small></div>';
+    document.body.appendChild(el);
+    requestAnimationFrame(function () { el.classList.add('in'); });
+    function close() { el.classList.remove('in'); setTimeout(function () { el.remove(); }, 400); document.removeEventListener('keydown', esc); }
+    function esc(e) { if (e.key === 'Escape') close(); }
+    el.querySelector('.thx-x').addEventListener('click', close);
+    el.querySelector('.thx-later').addEventListener('click', close);
+    el.addEventListener('click', function (e) { if (e.target === el) close(); });
+    document.addEventListener('keydown', esc);
+    if (SK.track) SK.track('thanks-shown');
   };
 
   // Drop zone: el = .drop element containing <input type=file>

@@ -1,0 +1,80 @@
+{
+ "topic": "Jensen Huang Nvidia chips smuggled into China",
+ "kicker": "Chip probe",
+ "title": "Jensen Huang admits Nvidia chips were smuggled into China. What's next?",
+ "description": "Nvidia CEO Jensen Huang told US lawmakers some chips were smuggled into China. What he said, the DOJ subpoenas and today's Senate hearing.",
+ "tldr": [
+  "Nvidia CEO Jensen Huang admitted to US lawmakers that some Nvidia chips were smuggled into China.",
+  "The US Justice Department has subpoenaed Nvidia for records in its chip-smuggling probes.",
+  "Huang faces a public Senate Banking Committee hearing on Thursday, December 3."
+ ],
+ "tags": [
+  "Jensen Huang",
+  "Nvidia",
+  "Nvidia chips China",
+  "Megaspeed",
+  "AI chip smuggling",
+  "Senate Banking Committee"
+ ],
+ "sections": [
+  {
+   "heading": "What did Jensen Huang admit?",
+   "paragraphs": [
+    "Nvidia boss Jensen Huang has admitted that some of his company's AI chips were smuggled into China.",
+    "He said it on Tuesday, December 1, at a closed-door hearing in Washington. The hearing ran about 11 hours, the Financial Times reported.",
+    "\"Contrary to his past remarks, he acknowledged that some Nvidia chips were smuggled into China,\" said Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee."
+   ]
+  },
+  {
+   "heading": "Why lawmakers were not satisfied",
+   "paragraphs": [
+    "Huang said he did not know the exact routes the chips took. He said Nvidia never knowingly sold restricted chips to buyers who would send them to China, Fox News reported.",
+    "Lawmakers from both parties were unhappy. China committee chair John Moolenaar called Huang \"very naive\".",
+    "Foreign Affairs chair Brian Mast said Huang's most common answers were \"I do not recall\" and \"I don't know\"."
+   ]
+  },
+  {
+   "heading": "Megaspeed and the DOJ subpoenas",
+   "paragraphs": [
+    "Much of the questioning was about Megaspeed. It is a Singapore-based company and one of Nvidia's biggest Asian buyers. US authorities are looking into claims it moved chips to China. Megaspeed denies this.",
+    "A former Megaspeed executive, Alice Huang, is suspected by US officials of being a Chinese intelligence asset. She is not related to Jensen Huang, but he has admitted a personal relationship with her.",
+    "He said he does not believe she was a spy, and that he never gave her confidential information. He did admit leaving his devices alone with her at times.",
+    "Separately, the Justice Department has subpoenaed Nvidia for records, Bloomberg and Fox News reported. A source told Fox News that Nvidia itself is not the target."
+   ]
+  },
+  {
+   "heading": "What happens next?",
+   "paragraphs": [
+    "Nvidia's top lawyer, Tim Teter, faced the same House committees in private on Wednesday.",
+    "On Thursday, December 3, Huang appears at a public Senate Banking Committee hearing. This will be his first open questioning on the issue.",
+    "Huang still argues that US firms must sell abroad to win the AI race. The big question now is whether Congress will push for tougher anti-smuggling rules."
+   ]
+  }
+ ],
+ "slug": "2026-12-03-jensen-huang-nvidia-chips-smuggled-china",
+ "lang": "en",
+ "category": "tech",
+ "date": "2026-12-03T01:50+00:00",
+ "sources": [
+  {
+   "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+   "link": "https://www.irishtimes.com/business/2026/12/02/jensen-huang-admits-nvidia-chips-were-smuggled-into-china/",
+   "source": "Financial Times (via The Irish Times)"
+  },
+  {
+   "title": "DOJ serves Nvidia subpoenas over AI chip export probes, source says",
+   "link": "https://www.foxbusiness.com/politics/doj-serves-nvidia-subpoenas-related-alleged-chinese-spys-data-center-company",
+   "source": "Fox Business"
+  },
+  {
+   "title": "Jensen Huang Admits Chips Reached China; DOJ Seeks Nvidia Records",
+   "link": "https://en.sedaily.com/world/2026/12/02/jensen-huang-admits-chips-reached-china-doj-seeks-nvidia",
+   "source": "Seoul Economic Daily"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang says he did not give 'confidential information' to alleged Chinese spy",
+   "link": "https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html",
+   "source": "Yahoo News"
+  }
+ ]
+}

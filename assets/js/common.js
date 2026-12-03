@@ -25,6 +25,79 @@
 
   var ROOT = (document.currentScript && document.currentScript.getAttribute('data-root')) || './';
 
+  // ---- App mode: inside the installed Android app (TWA) or home-screen app ----
+  var APP = (function () {
+    var flag = null;
+    try { if (/[?&]source=app\b/.test(location.search)) sessionStorage.setItem('docaura-app', '1'); flag = sessionStorage.getItem('docaura-app'); } catch (e) {}
+    return flag === '1' || (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || document.referrer.indexOf('android-app://') === 0;
+  })();
+  if (APP) document.documentElement.classList.add('app-mode');
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Remember tools people use, so the app home can show "Recent"
+    var head = document.querySelector('.tool-head h1'), path = location.pathname.replace(/^.*?docaura\.online/, '');
+    var slug = location.pathname.replace(/^\/+|\/+$/g, '');
+    if (head && slug && !/^(open|offline|support|about|privacy|terms|contact|guides)/.test(slug)) {
+      try {
+        var rec = JSON.parse(localStorage.getItem('docaura-recent') || '[]').filter(function (x) { return x.s !== slug; });
+        rec.unshift({ s: slug, t: head.textContent.trim().slice(0, 40) });
+        localStorage.setItem('docaura-recent', JSON.stringify(rec.slice(0, 6)));
+      } catch (e) {}
+    }
+    if (!APP) return;
+    // Bottom tab bar
+    var tabs = [['', '🏠', 'Home'], ['resize-image/', '🖼️', 'Photo'], ['compress-pdf/', '📄', 'PDF'], ['resume-builder/', '📋', 'Resume'], ['open/', '📂', 'Open']];
+    var nav = document.createElement('nav'); nav.className = 'app-tabs'; nav.setAttribute('aria-label', 'App');
+    tabs.forEach(function (t) {
+      var a = document.createElement('a'); a.href = ROOT + t[0];
+      var here = t[0] ? location.pathname.indexOf('/' + t[0]) !== -1 : /^\/(hi\/)?$/.test(location.pathname);
+      if (here) a.setAttribute('aria-current', 'page');
+      a.innerHTML = '<span aria-hidden="true">' + t[1] + '</span><small>' + t[2] + '</small>';
+      nav.appendChild(a);
+    });
+    document.body.appendChild(nav);
+    // Recent tools on the app home
+    var grid = document.getElementById('tool-grid');
+    if (grid) {
+      var rec2 = []; try { rec2 = JSON.parse(localStorage.getItem('docaura-recent') || '[]'); } catch (e) {}
+      var cards = rec2.map(function (r) { return grid.querySelector('a.tool[href$="' + r.s + '/"]'); }).filter(Boolean).slice(0, 4);
+      if (cards.length) {
+        var sec = document.createElement('section'); sec.className = 'section app-recent';
+        sec.innerHTML = '<div class="wrap"><h2>Recent</h2><div class="tools"></div></div>';
+        cards.forEach(function (c) { sec.querySelector('.tools').appendChild(c.cloneNode(true)); });
+        var hero = document.querySelector('.hero'); if (hero) hero.parentNode.insertBefore(sec, hero.nextSibling);
+      }
+    }
+  });
+
+  // ---- Files shared to DocAura (Share → DocAura, or "Open with"): hand them to this tool's file picker ----
+  if (/[?&]shared=1\b/.test(location.search) && !/\/open\/?$/.test(location.pathname) && window.caches) {
+    document.addEventListener('DOMContentLoaded', function () {
+      caches.open('docaura-inbox').then(function (c) {
+        return c.match('/__inbox/meta').then(function (m) {
+          if (!m) return;
+          return m.json().then(function (meta) {
+            return Promise.all(meta.map(function (x, i) {
+              return c.match('/__inbox/' + i).then(function (r) { return r ? r.blob().then(function (b) { return new File([b], x.name, { type: x.type }); }) : null; });
+            })).then(function (files) {
+              files = files.filter(Boolean);
+              var input = document.querySelector('.drop input[type=file], input[type=file]');
+              if (!input || !files.length) return;
+              var dt = new DataTransfer();
+              (input.multiple ? files : files.slice(0, 1)).forEach(function (f) { dt.items.add(f); });
+              setTimeout(function () {   // let the tool finish setting up first
+                input.files = dt.files;
+                input.dispatchEvent(new Event('change', { bubbles: true }));
+                caches.delete('docaura-inbox');
+                if (window.SK && SK.track) SK.track('shared-file-used');
+              }, 400);
+            });
+          });
+        });
+      }).catch(function () {});
+    });
+  }
+
   // ---- Bigger text toggle (remembered per browser) ----
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   if (store('sk-big') === '1') document.documentElement.classList.add('big-text');
@@ -56,7 +129,7 @@
 
   // ---- Ads: only load when a publisher id is set ----
   function initAds() {
-    if (!ADSENSE_CLIENT) return;
+    if (!ADSENSE_CLIENT || APP) return;   // no ads inside the app
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADSENSE_CLIENT;

@@ -1,0 +1,26 @@
+<!---
+{"slug": "open", "title": "Open a Photo or PDF in DocAura", "desc": "Share or open any photo or PDF with DocAura and pick what to do: resize, compress, merge, convert and more. Works offline, files never leave your phone.", "priority": "0.2", "scripts": ["assets/js/open.js"]}
+--->
+<main id="main" class="wrap narrow open-page">
+  <div class="tool-head"><a class="back" href="{{R}}" aria-label="Back to all tools">{{ICON:back:26:#3B2D8F}}</a><h1>Open a file</h1></div>
+  <p class="tool-sub">Share a photo or PDF to DocAura from your gallery, WhatsApp or file manager, or choose one here. Then pick what to do with it.</p>
+
+  <section class="open-files" id="open-files" hidden aria-live="polite">
+    <h2 class="open-h">Your file</h2>
+    <div class="open-list" id="open-list"></div>
+  </section>
+
+  <section id="open-tools" hidden>
+    <h2 class="open-h">What would you like to do?</h2>
+    <div class="open-grid" id="open-grid"></div>
+  </section>
+
+  <label class="drop open-drop" id="open-pick">
+    <input type="file" id="open-input" accept="image/*,application/pdf,.pdf,.heic,.heif" multiple>
+    <span class="drop-ic">{{ICON:upload:40:#3B2D8F}}</span>
+    <b>Tap to choose a photo or PDF</b>
+    <span class="hint">JPG, PNG, WEBP, iPhone HEIC or PDF. Nothing is uploaded.</span>
+  </label>
+
+  <p class="hint open-note">Tip: in your gallery or WhatsApp, tap <b>Share</b> and choose <b>DocAura</b> to open files here directly.</p>
+</main>

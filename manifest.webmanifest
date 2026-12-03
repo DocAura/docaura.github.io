@@ -67,6 +67,17 @@
   ],
   "shortcuts": [
     {
+      "name": "Open a photo or PDF",
+      "short_name": "Open file",
+      "url": "./open/?source=app",
+      "icons": [
+        {
+          "src": "assets/img/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
       "name": "Resize photo to KB",
       "short_name": "Resize photo",
       "url": "./resize-image/?source=app",
@@ -98,17 +109,65 @@
           "sizes": "192x192"
         }
       ]
-    },
-    {
-      "name": "Passport photo",
-      "short_name": "Passport photo",
-      "url": "./passport-photo/?source=app",
-      "icons": [
+    }
+  ],
+  "share_target": {
+    "action": "./open/",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "files": [
         {
-          "src": "assets/img/icon-192.png",
-          "sizes": "192x192"
+          "name": "files",
+          "accept": [
+            "image/*",
+            "application/pdf",
+            ".pdf",
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".heic",
+            ".heif"
+          ]
         }
       ]
     }
+  },
+  "file_handlers": [
+    {
+      "action": "./open/",
+      "accept": {
+        "application/pdf": [
+          ".pdf"
+        ],
+        "image/jpeg": [
+          ".jpg",
+          ".jpeg"
+        ],
+        "image/png": [
+          ".png"
+        ],
+        "image/webp": [
+          ".webp"
+        ],
+        "image/heic": [
+          ".heic",
+          ".heif"
+        ]
+      },
+      "launch_type": "single-client"
+    }
+  ],
+  "launch_handler": {
+    "client_mode": [
+      "navigate-existing",
+      "auto"
+    ]
+  },
+  "display_override": [
+    "standalone"
   ]
 }

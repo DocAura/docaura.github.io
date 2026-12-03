@@ -811,7 +811,7 @@ def page(meta, body):
 <meta name="description" content="%(desc)s">
 %(canonical)s%(hreflang)s%(og)s%(robots)s
 <meta name="theme-color" content="#3B2D8F">%(adsmeta)s
-<link rel="icon" href="%(r)sassets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="%(r)sfavicon.ico" sizes="48x48"><link rel="icon" href="%(r)sassets/img/favicon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="%(r)sassets/img/favicon-192.png" sizes="192x192" type="image/png"><link rel="icon" href="%(r)sassets/img/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="%(r)smanifest.webmanifest">
 <link rel="apple-touch-icon" href="%(r)sassets/img/icon-192.png">
 <link rel="preload" href="%(r)sassets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>

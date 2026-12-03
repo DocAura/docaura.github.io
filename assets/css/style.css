@@ -464,7 +464,7 @@ a.show-use { text-decoration: none; }
   .sup-full { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "cup qr" "btns qr" "note note"; align-items: center; text-align: left; gap: 14px 40px; padding: 30px 40px; }
   .sup-full .sup-cup { grid-area: cup; margin: 0; }
   .sup-full .sup-btns { grid-area: btns; justify-content: flex-start; }
-  .sup-full .sup-qr { grid-area: qr; margin: 0; }
+  .sup-full .sup-qrs { grid-area: qr; }
   .sup-full > .hint { grid-area: note; text-align: center; }
 }
 /* "Buy me a chai" card inside the homepage tool grid */
@@ -717,3 +717,23 @@ img { image-rendering: auto; }
 .tot b { display: block; font-size: 1.35em; color: var(--indigo); font-variant-numeric: tabular-nums; line-height: 1.2; }
 .tot small { color: var(--muted); font-size: .72em; }
 .totals-mini { margin: 4px 0 8px; font-size: .8em; color: var(--muted); }
+
+/* ---------- Support page: both QR codes side by side, never overlapping ---------- */
+.sup-qrs { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
+.sup-qrs .sup-qr { margin: 0; width: 240px; text-align: center; }
+.sup-qr-tag { display: inline-block; white-space: nowrap; padding: 5px 12px; border-radius: 999px; background: #fff; color: var(--indigo); font-weight: 700; font-size: .78em; box-shadow: var(--clay); }
+.sup-qr img { transition: transform .3s ease; }
+.sup-qr:hover img { transform: scale(1.04) rotate(-1deg); }
+@media (min-width: 760px) {
+  .sup-full { grid-template-columns: 1fr; grid-template-areas: "cup" "btns" "qr" "note"; justify-items: center; text-align: center; }
+  .sup-full .sup-btns { justify-content: center; }
+}
+
+/* ---------- Smooth motion: gentle reveal on scroll + springy buttons ---------- */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.btn, .tool, .guide-card, .chip-btn, .sup-chip { transition: transform .18s cubic-bezier(.2,.8,.2,1), box-shadow .18s ease, background-color .18s ease; }
+.btn:active, .tool:active, .guide-card:active, .chip-btn:active { transform: scale(.97); }
+@media (hover: hover) { .tool:hover, .guide-card:hover { transform: translateY(-3px); } }
+.section { content-visibility: auto; contain-intrinsic-size: auto 600px; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .btn, .tool, .guide-card { transition: none; } }

@@ -334,6 +334,24 @@
     }).catch(function () {});
   })();
 
+
+  // Gentle reveal as sections scroll into view (skipped for reduced motion or old browsers)
+  (function () {
+    var els = document.querySelectorAll('.reveal, main .section > .wrap > h2, .tools .tool, .guide-card, .sup-home');
+    if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      els.forEach(function (e) { e.classList.add('in'); }); return;
+    }
+    var io = new IntersectionObserver(function (list) {
+      list.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(function (e, i) {
+      var r = e.getBoundingClientRect();
+      if (r.top < innerHeight) { e.classList.add('in'); return; }   // already on screen: show at once, no flash
+      if (!e.classList.contains('reveal')) { e.classList.add('reveal'); e.style.transitionDelay = (i % 4) * 40 + 'ms'; }
+      io.observe(e);
+    });
+  })();
+
   // Drop zone: el = .drop element containing <input type=file>
   SK.drop = function (el, onFiles) {
     var input = el.querySelector('input[type=file]');

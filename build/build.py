@@ -705,11 +705,12 @@ def support_inner(r, kind, lang='en'):
                 '<div class="sup-cup">' + CHAI_SVG + '</div><div class="sup-text"><b>Made with love, kept free by kindness</b>'
                 '<span>No login, no watermark, no subscription — ever. If DocAura helped you, you can buy me a chai. Totally your wish. 💜</span></div>'
                 '<div class="sup-btns"><a class="btn" href="%ssupport/" data-track="support-home">Support DocAura</a></div></aside></div></section>') % r
-    qr = ('<figure class="sup-qr" id="qr"><img src="%sassets/img/upi-qr.svg" width="220" height="220" alt="UPI QR code to support DocAura">'
-          '<figcaption>Scan with GPay, PhonePe, Paytm or any UPI app.<br>Type <b>any amount you wish</b>.</figcaption></figure>') % r if SUP_UPI else ''
+    qr = ('<figure class="sup-qr" id="qr"><span class="sup-qr-tag">🇮🇳 In India · UPI</span><img src="%sassets/img/upi-qr.svg" width="220" height="220" alt="UPI QR code to support DocAura">'
+          '<figcaption>Scan with GPay, PhonePe, Paytm or any UPI app. Type <b>any amount you wish</b>.</figcaption></figure>') % r if SUP_UPI else ''
     if ABROAD_URL:
-        qr += ('<figure class="sup-qr"><img src="%sassets/img/abroad-qr.svg" width="220" height="220" alt="QR code to tip DocAura from abroad">'
-               '<figcaption>Outside India? Scan to tip with a card or PayPal on %s.<br><b>$1 to $5</b> is plenty. Thank you!</figcaption></figure>') % (r, ABROAD_NAME)
+        qr += ('<figure class="sup-qr"><span class="sup-qr-tag">🌍 Abroad · card or PayPal</span><img src="%sassets/img/abroad-qr.svg" width="220" height="220" alt="QR code to tip DocAura from abroad">'
+               '<figcaption>Scan to tip on %s. <b>$1 to $5</b> is plenty. Thank you!</figcaption></figure>') % (r, ABROAD_NAME)
+    if qr: qr = '<div class="sup-qrs">' + qr + '</div>'
     return ('<div class="support sup-full"><div class="sup-scene big">' + CHAI_SCENE + '</div>'
             '<div class="sup-btns center">%s%s</div>%s'
             '<p class="hint" style="text-align:center;margin:0">Payments go straight to my %s. DocAura never sees your card or bank details.</p></div>') % (upi_btn, bmc_btn, qr,

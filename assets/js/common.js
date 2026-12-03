@@ -261,15 +261,17 @@
     var hi = (document.documentElement.lang || '').indexOf('hi') === 0;
     var upi = document.querySelector('a.sup-upi'), sup = (document.querySelector('a.sup-more, a.sup-chip') || {}).href || '/support/';
     var mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
-    var href = (upi && mobile) ? upi.getAttribute('href') : sup;
+    var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+    var abroad = !/^Asia\/(Kolkata|Calcutta)$/.test(tz), ab = document.querySelector('a.sup-abroad');
+    var href = (abroad && ab) ? ab.getAttribute('href') : (upi && mobile) ? upi.getAttribute('href') : sup;
     var t = hi ? {
       h: 'आपकी फ़ाइल तैयार है! 🎉',
       p: 'DocAura को एक इंसान ने भारत में बनाया है, ताकि हर स्टूडेंट और नौकरी ढूँढने वाले को ये टूल्स फ़्री मिलें। कोई वॉटरमार्क नहीं, कोई लॉगिन नहीं। अगर आज इसने आपकी मदद की, तो ₹10 की एक छोटी-सी चाय अगले इंसान के लिए इसे फ़्री रखती है।',
       b: 'मुझे एक चाय पिलाएं ☕', l: 'अभी नहीं', s: 'पपी भी आपको थैंक यू कहता है 🐶'
     } : {
       h: 'Your file is ready! 🎉',
-      p: 'DocAura is made by one person in India so every student and job seeker gets these tools free, with no watermark and no login. If it saved your day, a small chai (even ₹10) keeps it free for the next person.',
-      b: 'Buy me a chai ☕', l: 'Maybe later', s: 'Our little pup says thank you too 🐶'
+      p: 'DocAura is made by one person in India so every student and job seeker gets these tools free, with no watermark and no login. If it saved your day, a small ' + ((abroad && ab) ? 'tip (even $1)' : 'chai (even ₹10)') + ' keeps it free for the next person.',
+      b: (abroad && ab) ? 'Tip $1 to $5 ☕' : 'Buy me a chai ☕', l: 'Maybe later', s: 'Our little pup says thank you too 🐶'
     };
     var pup = '<svg class="thx-pup" viewBox="0 0 160 140" aria-hidden="true">' +
       '<ellipse cx="80" cy="132" rx="52" ry="6" fill="#3B2D8F" opacity=".12"/>' +
@@ -289,7 +291,7 @@
     el.id = 'thx'; el.className = 'thx'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'false'); el.setAttribute('aria-labelledby', 'thx-h');
     el.innerHTML = '<div class="thx-card"><button type="button" class="thx-x" aria-label="Close">×</button>' + pup +
       '<h2 id="thx-h">' + t.h + '</h2><p>' + t.p + '</p>' +
-      '<div class="thx-btns"><a class="btn thx-go" href="' + href + '" data-track="support-thanks">' + t.b + '</a>' +
+      '<div class="thx-btns"><a class="btn thx-go" href="' + href + '"' + ((abroad && ab) ? ' target="_blank" rel="noopener noreferrer"' : '') + ' data-track="support-thanks">' + t.b + '</a>' +
       '<button type="button" class="thx-later">' + t.l + '</button></div><small>' + t.s + '</small></div>';
     document.body.appendChild(el);
     requestAnimationFrame(function () { el.classList.add('in'); });

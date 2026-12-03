@@ -2,7 +2,7 @@
 [build]
   publish = "public"
   # Only rebuild when something inside stats/ changed (pushes to the main site skip this)
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- \"$(git rev-parse --show-toplevel)/stats\""
 
 [[headers]]
   for = "/*"

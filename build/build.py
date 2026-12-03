@@ -578,7 +578,12 @@ SUP_UPI = CONFIG.get('support_upi', '').strip()
 SUP_BMC = re.sub(r'[^A-Za-z0-9_-]', '', CONFIG.get('support_bmc', ''))
 if SUP_UPI and not re.fullmatch(r'[A-Za-z0-9._-]{2,256}@[A-Za-z][A-Za-z0-9.-]{1,64}', SUP_UPI):
     raise SystemExit('support_upi must look like name@bank')
-SUPPORT_ON = bool(SUP_UPI or SUP_BMC)
+SUP_KOFI = re.sub(r'[^A-Za-z0-9_]', '', CONFIG.get('support_kofi', ''))
+SUP_PAYPAL = re.sub(r'[^A-Za-z0-9_-]', '', CONFIG.get('support_paypal', ''))
+# One "from abroad" link for visitors outside India (cards / PayPal): Ko-fi, else PayPal.me, else Buy Me a Coffee
+ABROAD_URL = ('https://ko-fi.com/' + SUP_KOFI) if SUP_KOFI else ('https://paypal.me/' + SUP_PAYPAL) if SUP_PAYPAL else ('https://buymeacoffee.com/' + SUP_BMC) if SUP_BMC else ''
+ABROAD_NAME = 'Ko-fi' if SUP_KOFI else 'PayPal' if SUP_PAYPAL else 'Buy Me a Coffee'
+SUPPORT_ON = bool(SUP_UPI or ABROAD_URL)
 
 # Animated "cutting chai" glass: amber tea, foam, rising steam (animated in style.css)
 CHAI_SVG = ('<svg class="chai" viewBox="0 0 64 64" aria-hidden="true">'
@@ -647,6 +652,8 @@ def write_upi_qr():
     import qrcode, qrcode.image.svg
     img = qrcode.make(upi_link(), image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=2)
     img.save(os.path.join(ROOT, 'assets', 'img', 'upi-qr.svg'))
+    if ABROAD_URL:
+        qrcode.make(ABROAD_URL, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=2).save(os.path.join(ROOT, 'assets', 'img', 'abroad-qr.svg'))
 
 def share_html(lang='en'):
     """Shown after a download: share with a friend (WhatsApp, Telegram, copy) and install as an app."""
@@ -686,8 +693,8 @@ def support_inner(r, kind, lang='en'):
                 '<span>यह सबके लिए फ़्री है, और आप जैसे अच्छे लोगों की वजह से फ़्री रहता है। चाहें तो मुझे एक चाय पिलाएं — जितनी आपकी मर्ज़ी, कोई दबाव नहीं। 💜</span></div>'
                 '<div class="sup-btns">%s<a class="sup-more" href="%ssupport/">और तरीके</a></div></aside>') % (btn, r)
     upi_btn = ('<a class="btn sup-upi" href="%s" data-qr="%ssupport/#qr" data-track="support-upi">Buy me a chai</a>' % (html.escape(upi_link()), r)) if SUP_UPI else ''
-    bmc_btn = ('<a class="btn %s" href="https://buymeacoffee.com/%s" target="_blank" rel="noopener noreferrer" data-track="support-bmc">🌍 Coffee%s</a>' % (
-        'btn-light' if SUP_UPI else '', SUP_BMC, ' from abroad' if SUP_UPI else '')) if SUP_BMC else ''
+    bmc_btn = ('<a class="btn %s sup-abroad" href="%s" target="_blank" rel="noopener noreferrer" data-track="support-abroad">🌍 Tip $1–$5 from abroad</a>' % (
+        'btn-light' if SUP_UPI else '', ABROAD_URL)) if ABROAD_URL else ''
     if kind == 'after':
         return ('<aside class="support sup-after" data-support-after hidden aria-label="Support DocAura">'
                 '<div class="sup-scene">' + CHAI_SCENE + '</div><div class="sup-text"><b>Did DocAura save your day?</b>'
@@ -700,10 +707,13 @@ def support_inner(r, kind, lang='en'):
                 '<div class="sup-btns"><a class="btn" href="%ssupport/" data-track="support-home">Support DocAura</a></div></aside></div></section>') % r
     qr = ('<figure class="sup-qr" id="qr"><img src="%sassets/img/upi-qr.svg" width="220" height="220" alt="UPI QR code to support DocAura">'
           '<figcaption>Scan with GPay, PhonePe, Paytm or any UPI app.<br>Type <b>any amount you wish</b>.</figcaption></figure>') % r if SUP_UPI else ''
+    if ABROAD_URL:
+        qr += ('<figure class="sup-qr"><img src="%sassets/img/abroad-qr.svg" width="220" height="220" alt="QR code to tip DocAura from abroad">'
+               '<figcaption>Outside India? Scan to tip with a card or PayPal on %s.<br><b>$1 to $5</b> is plenty. Thank you!</figcaption></figure>') % (r, ABROAD_NAME)
     return ('<div class="support sup-full"><div class="sup-scene big">' + CHAI_SCENE + '</div>'
             '<div class="sup-btns center">%s%s</div>%s'
             '<p class="hint" style="text-align:center;margin:0">Payments go straight to my %s. DocAura never sees your card or bank details.</p></div>') % (upi_btn, bmc_btn, qr,
-            ' / Buy Me a Coffee account'.join(['UPI', '']) if (SUP_UPI and SUP_BMC) else ('UPI account' if SUP_UPI else 'Buy Me a Coffee account'))
+            ('UPI / %s account' % ABROAD_NAME) if (SUP_UPI and ABROAD_URL) else ('UPI account' if SUP_UPI else ABROAD_NAME + ' account'))
 
 def og_image(meta):
     """Per-tool social preview picture (made by build/og_images.py); falls back to the general one."""

@@ -1,0 +1,77 @@
+{
+ "topic": "NSA warning that AI discoveries pose a significant threat to encryption, joint statement with CISA and ONCD says no immediate threat, Anthropic lattice cryptography research, Amazon Apple Google Microsoft OpenAI back post-quantum migration, what it means for passwords and chats",
+ "kicker": "சைபர் பாதுகாப்பு",
+ "title": "AI-யால் என்க்ரிப்ஷனுக்கு ஆபத்து: NSA எச்சரிக்கை. உங்கள் தரவு பத்திரமா?",
+ "description": "AI கண்டுபிடிப்புகள் என்க்ரிப்ஷனுக்கு 'கடும் அச்சுறுத்தல்' என NSA கூறுகிறது. AI என்ன கண்டது, உங்களுக்கு என்ன அர்த்தம் என்று பாருங்கள்.",
+ "tldr": [
+  "AI நிறுவனங்களின் சமீபத்திய கண்டுபிடிப்புகள் இன்றைய சில என்க்ரிப்ஷன் முறைகளுக்கு 'கடும் அச்சுறுத்தல்' என அமெரிக்க NSA கூறுகிறது.",
+  "CISA, வெள்ளை மாளிகை சைபர் அலுவலகத்துடன் இணைந்த அறிக்கை உடனடி, பரவலான ஆபத்து இல்லை என்கிறது.",
+  "அமேசான், ஆப்பிள், கூகுள், மைக்ரோசாஃப்ட், OpenAI உட்பட 8 நிறுவனங்கள் போஸ்ட்-குவாண்டம் என்க்ரிப்ஷனுக்கு விரைவாக மாற வலியுறுத்துகின்றன."
+ ],
+ "tags": [
+  "NSA எச்சரிக்கை",
+  "AI என்க்ரிப்ஷன் அச்சுறுத்தல்",
+  "போஸ்ட்-குவாண்டம் கிரிப்டோகிராஃபி",
+  "சைபர் பாதுகாப்பு",
+  "Anthropic"
+ ],
+ "sections": [
+  {
+   "heading": "உங்கள் தரவு இப்போது பாதுகாப்பானதா?",
+   "paragraphs": [
+    "இப்போதைக்கு ஆம். NSA, CISA, வெள்ளை மாளிகையின் தேசிய சைபர் இயக்குநர் அலுவலகம் இணைந்து வெளியிட்ட அறிக்கை, AI முன்னேற்றம் \"உடனடி, பரவலான அச்சுறுத்தல்\" அல்ல என்கிறது என ராய்ட்டர்ஸ் தெரிவித்தது.",
+    "ஆனால் டிசம்பர் 2 அன்று NSA தனியாக ஒரு ஆலோசனையும் வெளியிட்டது. முக்கியத் தகவலைக் காக்கும் அமைப்புகளுக்கு இது \"கடும் அச்சுறுத்தல்\" என அது கூறியது.",
+    "இந்த இரண்டு செய்திகளையும் முழுமையாகப் பொருத்த முடியவில்லை என ராய்ட்டர்ஸ் கூறியது. எந்த அறிக்கையும் பாதிக்கப்பட்ட அமைப்புகளைப் பெயரிடவில்லை."
+   ]
+  },
+  {
+   "heading": "AI உண்மையில் என்ன கண்டுபிடித்தது?",
+   "paragraphs": [
+    "டிசம்பர் 1 அன்று Anthropic ஓர் ஆய்வை வெளியிட்டது. வெளியிடப்படாத Claude மாடல், லாட்டிஸ் அடிப்படையிலான போஸ்ட்-குவாண்டம் தரங்களின் கணிதத்தைத் தாக்க புதிய வழியைக் கண்டதாக ஃபார்ச்சூன் தெரிவித்தது.",
+    "இன்றைய அமைப்புகளுக்கு நடைமுறை பாதிப்பு இல்லை என Anthropic கூறியது. உண்மையான தாக்குதலுக்கு \"அறிவியல் புனைகதை அளவு வளங்கள்\" தேவை என கார்னெல் நிபுணர் நோவா ஸ்டீஃபன்ஸ்-டேவிடோவிட்ஸ் கூறினார்.",
+    "NSA எச்சரிக்கை இந்த ஆய்வைப் பற்றியதா, வேறு கண்டுபிடிப்பைப் பற்றியதா என உறுதிப்படுத்த முடியவில்லை என ராய்ட்டர்ஸ் கூறியது."
+   ]
+  },
+  {
+   "heading": "டெக் நிறுவனங்கள் ஏன் மேம்படுத்தலைக் கோருகின்றன?",
+   "paragraphs": [
+    "அமேசான், Anthropic, ஆப்பிள், கிளவுட்ஃப்ளேர், கூகுள், மைக்ரோசாஃப்ட், OpenAI, ஆரக்கிள் ஆகியவை NIST போஸ்ட்-குவாண்டம் தரங்களுக்கு விரைவில் மாறுவதை ஆதரிப்பதாக டிஜிட்டல் டிரெண்ட்ஸ் தெரிவித்தது.",
+    "தங்களுக்கு ஏதோ விளக்கப்பட்டது, அது \"பெரிய விஷயம்\" என கிளவுட்ஃப்ளேர் CEO மேத்யூ பிரின்ஸ் கூறினார். விவரங்களைச் சொல்லவில்லை.",
+    "எதிரிகள் இப்போதே என்க்ரிப்ட் செய்த தரவைச் சேகரித்து, பின்னர் திறக்கக் காத்திருக்கிறார்கள் என NSA எச்சரித்தது. அதனால் \"உடனடியாக\" மேம்படுத்த வேண்டும் என்கிறது."
+   ]
+  },
+  {
+   "heading": "சாதாரண பயனர்கள் என்ன செய்ய வேண்டும்?",
+   "paragraphs": [
+    "பதற்றம் தேவையில்லை. போன், பிரவுசர், மெசேஜிங் ஆப்களை அப்டேட் செய்து வையுங்கள். பாதுகாப்பு மேம்பாடுகள் அப்டேட் மூலமே வரும் என டிஜிட்டல் டிரெண்ட்ஸ் கூறுகிறது.",
+    "குரோம், iMessage, சிக்னல் ஏற்கனவே ஏதோ ஒரு வடிவில் போஸ்ட்-குவாண்டம் பாதுகாப்பைப் பயன்படுத்துகின்றன. நிறுவனங்கள் NIST வழிகாட்டுதலைப் பின்பற்ற நிபுணர்கள் அறிவுறுத்துகின்றனர்."
+   ]
+  }
+ ],
+ "slug": "2026-12-03-nsa-ai-encryption-warning-post-quantum",
+ "lang": "ta",
+ "category": "tech",
+ "date": "2026-12-03T18:45+00:00",
+ "sources": [
+  {
+   "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+   "link": "https://www.thestar.com.my/tech/tech-news/2026/12/03/nsa-says-recent-discoveries-by-ai-firms-pose-039significant-threat039-to-encryption",
+   "source": "Reuters via The Star"
+  },
+  {
+   "title": "Days after Anthropic's cryptography breakthrough, NSA urges national security systems to speed up quantum-safe upgrades",
+   "link": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+   "source": "Fortune"
+  },
+  {
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "link": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "source": "The Register"
+  },
+  {
+   "title": "Big Tech joins the NSA in pushing post-quantum encryption after AI math breakthroughs",
+   "link": "https://www.digitaltrends.com/computing/your-passwords-and-private-chats-are-why-the-us-wants-post-quantum-encryption-sooner/",
+   "source": "Digital Trends"
+  }
+ ]
+}

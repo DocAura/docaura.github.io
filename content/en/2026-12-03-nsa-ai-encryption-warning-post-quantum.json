@@ -1,0 +1,77 @@
+{
+ "topic": "NSA warning that AI discoveries pose a significant threat to encryption, joint statement with CISA and ONCD says no immediate threat, Anthropic lattice cryptography research, Amazon Apple Google Microsoft OpenAI back post-quantum migration, what it means for passwords and chats",
+ "kicker": "Cyber security",
+ "title": "8 tech giants back NSA's AI encryption warning. Is your data safe?",
+ "description": "NSA says AI discoveries are a 'significant threat' to encryption. What AI found, why Big Tech wants post-quantum upgrades, and what it means for you.",
+ "tldr": [
+  "The US NSA says recent discoveries by AI companies are a 'significant threat' to some encryption in use today.",
+  "A joint statement with CISA and the White House cyber office says there is no immediate, widespread threat.",
+  "Amazon, Apple, Google, Microsoft, OpenAI and three others back a faster move to post-quantum encryption."
+ ],
+ "tags": [
+  "NSA encryption warning",
+  "AI encryption threat",
+  "post-quantum cryptography",
+  "Anthropic lattice research",
+  "cyber security"
+ ],
+ "sections": [
+  {
+   "heading": "Is your data safe right now?",
+   "paragraphs": [
+    "For now, yes. A joint statement from the NSA, CISA and the White House's Office of the National Cyber Director says recent AI advances \"do not present an immediate and widespread threat\" to encryption, Reuters reports.",
+    "But the NSA also issued its own advisory on December 2. It called the AI discoveries \"a significant threat to cryptographic systems protecting sensitive information.\"",
+    "Reuters noted it could not fully reconcile the two messages. Neither statement named the affected systems or the companies involved."
+   ]
+  },
+  {
+   "heading": "What did AI actually find?",
+   "paragraphs": [
+    "On December 1, Anthropic published research saying an unreleased Claude model found a new way to attack some of the maths behind lattice-based post-quantum standards, Fortune reports.",
+    "Anthropic said the results \"do not have practical, real-world consequences\" for today's systems. Cornell's Noah Stephens-Davidowitz told Fortune a real attack would need \"science-fiction-level resources.\"",
+    "Reuters said it could not confirm whether the NSA warning is about Anthropic's work or other, undisclosed discoveries."
+   ]
+  },
+  {
+   "heading": "Why are tech giants pushing upgrades?",
+   "paragraphs": [
+    "Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, said they \"strongly support\" moving to NIST's post-quantum standards \"as soon as possible,\" Digital Trends reports.",
+    "Cloudflare CEO Matthew Prince said: \"Yes, we were briefed on something. Yes, it's a big deal.\" He did not give details.",
+    "The NSA also warned that adversaries are already collecting encrypted data to decrypt later, Fortune reports. That is why it wants national security systems upgraded \"immediately.\""
+   ]
+  },
+  {
+   "heading": "What should ordinary users do?",
+   "paragraphs": [
+    "Nothing dramatic. Keep your phone, browser and messaging apps updated, because the upgrades arrive through updates, Digital Trends says.",
+    "Chrome, iMessage and Signal already use post-quantum protection in some form. Experts quoted by Fortune advise companies to stick to NIST guidance and keep their transition plans."
+   ]
+  }
+ ],
+ "slug": "2026-12-03-nsa-ai-encryption-warning-post-quantum",
+ "lang": "en",
+ "category": "tech",
+ "date": "2026-12-03T18:45+00:00",
+ "sources": [
+  {
+   "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+   "link": "https://www.thestar.com.my/tech/tech-news/2026/12/03/nsa-says-recent-discoveries-by-ai-firms-pose-039significant-threat039-to-encryption",
+   "source": "Reuters via The Star"
+  },
+  {
+   "title": "Days after Anthropic's cryptography breakthrough, NSA urges national security systems to speed up quantum-safe upgrades",
+   "link": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+   "source": "Fortune"
+  },
+  {
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "link": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "source": "The Register"
+  },
+  {
+   "title": "Big Tech joins the NSA in pushing post-quantum encryption after AI math breakthroughs",
+   "link": "https://www.digitaltrends.com/computing/your-passwords-and-private-chats-are-why-the-us-wants-post-quantum-encryption-sooner/",
+   "source": "Digital Trends"
+  }
+ ]
+}

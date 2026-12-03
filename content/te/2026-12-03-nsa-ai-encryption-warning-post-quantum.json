@@ -1,0 +1,77 @@
+{
+ "topic": "NSA warning that AI discoveries pose a significant threat to encryption, joint statement with CISA and ONCD says no immediate threat, Anthropic lattice cryptography research, Amazon Apple Google Microsoft OpenAI back post-quantum migration, what it means for passwords and chats",
+ "kicker": "సైబర్ భద్రత",
+ "title": "AI వల్ల ఎన్‌క్రిప్షన్‌కు ముప్పు: NSA హెచ్చరిక. మీ డేటా సేఫేనా?",
+ "description": "AI ఆవిష్కరణలు ఎన్‌క్రిప్షన్‌కు 'తీవ్ర ముప్పు' అని NSA చెప్పింది. AI ఏం కనుగొంది, సాధారణ యూజర్లకు దీని అర్థం ఏంటి తెలుసుకోండి.",
+ "tldr": [
+  "AI కంపెనీల తాజా ఆవిష్కరణలు ప్రస్తుత కొన్ని ఎన్‌క్రిప్షన్ వ్యవస్థలకు 'తీవ్ర ముప్పు' అని అమెరికా NSA చెప్పింది.",
+  "CISA, వైట్ హౌస్ సైబర్ కార్యాలయంతో కలిసి ఇచ్చిన ప్రకటనలో తక్షణ, విస్తృత ముప్పు లేదని తెలిపారు.",
+  "అమెజాన్, ఆపిల్, గూగుల్, మైక్రోసాఫ్ట్, OpenAI సహా 8 కంపెనీలు పోస్ట్-క్వాంటమ్ ఎన్‌క్రిప్షన్‌కు త్వరగా మారాలంటున్నాయి."
+ ],
+ "tags": [
+  "NSA హెచ్చరిక",
+  "AI ఎన్‌క్రిప్షన్ ముప్పు",
+  "పోస్ట్-క్వాంటమ్ క్రిప్టోగ్రఫీ",
+  "సైబర్ భద్రత",
+  "Anthropic"
+ ],
+ "sections": [
+  {
+   "heading": "మీ డేటా ఇప్పుడు సురక్షితమేనా?",
+   "paragraphs": [
+    "ప్రస్తుతానికి అవును. NSA, CISA, వైట్ హౌస్ నేషనల్ సైబర్ డైరెక్టర్ కార్యాలయం కలిసి ఇచ్చిన ప్రకటన ప్రకారం AI పురోగతి వల్ల \"తక్షణ, విస్తృత ముప్పు\" లేదు అని రాయిటర్స్ తెలిపింది.",
+    "కానీ డిసెంబర్ 2న NSA విడిగా ఒక సలహా కూడా ఇచ్చింది. సున్నిత సమాచారాన్ని కాపాడే వ్యవస్థలకు ఈ ఆవిష్కరణలు \"తీవ్ర ముప్పు\" అని అందులో చెప్పింది.",
+    "ఈ రెండు సందేశాలను పూర్తిగా పొంతన కుదర్చలేకపోయామని రాయిటర్స్ చెప్పింది. ఏ ప్రకటనలోనూ ప్రభావిత వ్యవస్థల పేర్లు లేవు."
+   ]
+  },
+  {
+   "heading": "AI నిజంగా ఏం కనుగొంది?",
+   "paragraphs": [
+    "డిసెంబర్ 1న Anthropic ఒక పరిశోధన ప్రచురించింది. విడుదల కాని Claude మోడల్ ఒకటి లాటిస్ ఆధారిత పోస్ట్-క్వాంటమ్ ప్రమాణాల గణితంపై కొత్త దాడి మార్గం కనుగొందని ఫార్చూన్ తెలిపింది.",
+    "నేటి వ్యవస్థలపై దీనికి ఆచరణాత్మక ప్రభావం లేదని Anthropic చెప్పింది. నిజమైన దాడికి \"సైన్స్ ఫిక్షన్ స్థాయి వనరులు\" కావాలని కార్నెల్ నిపుణుడు నోవా స్టీఫెన్స్-డేవిడోవిట్జ్ అన్నారు.",
+    "NSA హెచ్చరిక ఈ పరిశోధన గురించేనా, వేరే ఆవిష్కరణల గురించా అనేది నిర్ధారించలేకపోయామని రాయిటర్స్ చెప్పింది."
+   ]
+  },
+  {
+   "heading": "టెక్ కంపెనీలు అప్‌గ్రేడ్ ఎందుకు కోరుతున్నాయి?",
+   "paragraphs": [
+    "అమెజాన్, Anthropic, ఆపిల్, క్లౌడ్‌ఫ్లేర్, గూగుల్, మైక్రోసాఫ్ట్, OpenAI, ఒరాకిల్ కంపెనీలు NIST పోస్ట్-క్వాంటమ్ ప్రమాణాలకు వీలైనంత త్వరగా మారాలని మద్దతు ఇచ్చాయని డిజిటల్ ట్రెండ్స్ తెలిపింది.",
+    "తమకు ఏదో విషయం వివరించారని, అది \"పెద్ద విషయం\" అని క్లౌడ్‌ఫ్లేర్ CEO మాథ్యూ ప్రిన్స్ అన్నారు. వివరాలు చెప్పలేదు.",
+    "ప్రత్యర్థులు ఇప్పుడే ఎన్‌క్రిప్ట్ చేసిన డేటాను సేకరిస్తున్నారని, తర్వాత దాన్ని తెరవాలని చూస్తున్నారని NSA హెచ్చరించింది. అందుకే \"వెంటనే\" అప్‌గ్రేడ్ కావాలంటోంది."
+   ]
+  },
+  {
+   "heading": "సాధారణ యూజర్లు ఏం చేయాలి?",
+   "paragraphs": [
+    "భయపడాల్సిన అవసరం లేదు. ఫోన్, బ్రౌజర్, మెసేజింగ్ యాప్‌లను అప్‌డేట్ చేస్తూ ఉండండి. భద్రతా అప్‌గ్రేడ్‌లు అప్‌డేట్‌ల ద్వారానే వస్తాయని డిజిటల్ ట్రెండ్స్ చెప్పింది.",
+    "క్రోమ్, iMessage, సిగ్నల్ ఇప్పటికే ఏదో ఒక రూపంలో పోస్ట్-క్వాంటమ్ రక్షణ వాడుతున్నాయి. కంపెనీలు NIST మార్గదర్శకాలను పాటించాలని నిపుణులు సూచిస్తున్నారు."
+   ]
+  }
+ ],
+ "slug": "2026-12-03-nsa-ai-encryption-warning-post-quantum",
+ "lang": "te",
+ "category": "tech",
+ "date": "2026-12-03T18:45+00:00",
+ "sources": [
+  {
+   "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption",
+   "link": "https://www.thestar.com.my/tech/tech-news/2026/12/03/nsa-says-recent-discoveries-by-ai-firms-pose-039significant-threat039-to-encryption",
+   "source": "Reuters via The Star"
+  },
+  {
+   "title": "Days after Anthropic's cryptography breakthrough, NSA urges national security systems to speed up quantum-safe upgrades",
+   "link": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/",
+   "source": "Fortune"
+  },
+  {
+   "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+   "link": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "source": "The Register"
+  },
+  {
+   "title": "Big Tech joins the NSA in pushing post-quantum encryption after AI math breakthroughs",
+   "link": "https://www.digitaltrends.com/computing/your-passwords-and-private-chats-are-why-the-us-wants-post-quantum-encryption-sooner/",
+   "source": "Digital Trends"
+  }
+ ]
+}

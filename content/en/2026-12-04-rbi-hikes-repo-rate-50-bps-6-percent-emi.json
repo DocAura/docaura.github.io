@@ -1,0 +1,88 @@
+{
+ "topic": "RBI repo rate hike December 4 2026: 50 bps to 6%, SDF 5.75%, MSF 6.25%, home loan EMI impact, FD rates",
+ "kicker": "RBI policy",
+ "title": "RBI hikes repo rate to 6%, double the 25 bps most expected. Your EMI?",
+ "description": "RBI repo rate hike: the MPC raised the rate by 50 bps to 6% on December 4. What it means for your home loan EMI and FD rates.",
+ "tldr": [
+  "The RBI raised the repo rate by 50 basis points, from 5.50% to 6.00%, on December 4. Business Standard reports the vote was unanimous.",
+  "Most economists had expected only 25 bps. The RBI kept its 'calibrated tightening' stance.",
+  "On a ₹50 lakh, 20-year loan, a full pass-through adds about ₹1,595 a month to the EMI. FD rates may rise too."
+ ],
+ "tags": [
+  "RBI repo rate",
+  "RBI rate hike",
+  "home loan EMI",
+  "Sanjay Malhotra",
+  "RBI MPC December 2026",
+  "FD rates"
+ ],
+ "sections": [
+  {
+   "heading": "What did the RBI decide today?",
+   "paragraphs": [
+    "The Reserve Bank of India raised its repo rate by 50 basis points on Friday, December 4. The rate goes from 5.50% to 6.00%. Governor Sanjay Malhotra announced it at 10 am IST.",
+    "Business Standard reports the six-member Monetary Policy Committee voted unanimously. The RBI kept its 'calibrated tightening' stance.",
+    "Other rates moved too. The standing deposit facility (SDF) rate is now 5.75%. The marginal standing facility (MSF) rate and the bank rate are now 6.25%, per Business Standard."
+   ]
+  },
+  {
+   "heading": "Why is a 50 bps hike a surprise?",
+   "paragraphs": [
+    "Most forecasts said 25 bps. Trading Economics listed 5.75% as the consensus. A Reuters poll cited by Kotak Neo had nearly 90% of 61 economists expecting 25 bps.",
+    "A few saw a bigger move coming. Upstox reported that SBI Research, Deutsche Bank, HSBC and Nomura expected 50 bps. SBI Research had called 25 bps 'an outlier'.",
+    "This is the second hike in a row. In October, the RBI raised the rate by 25 bps to 5.50%. That was its first hike since February 2023."
+   ]
+  },
+  {
+   "heading": "How much will your EMI rise?",
+   "paragraphs": [
+    "Most new floating home loans are linked to the repo rate. Banks usually pass on changes at the next reset. They can raise the EMI or stretch the loan tenure.",
+    "A simple example, from our own calculation. A ₹50 lakh, 20-year loan at 8.5% has an EMI of about ₹43,391. At 9.0%, it is about ₹44,986. That is ₹1,595 more each month.",
+    "For a ₹30 lakh loan of the same kind, the rise is about ₹957 a month. Your actual change depends on your bank and loan terms."
+   ]
+  },
+  {
+   "heading": "What it means for savers, and what comes next",
+   "paragraphs": [
+    "Savers may gain. Banks often raise fixed deposit rates after a hike, though the timing differs by bank.",
+    "The RBI is trying to cool inflation. Retail inflation crossed 6% in October, above the RBI's upper limit. The next MPC meeting is due from February 3 to 5, 2027."
+   ]
+  }
+ ],
+ "slug": "2026-12-04-rbi-hikes-repo-rate-50-bps-6-percent-emi",
+ "lang": "en",
+ "category": "india",
+ "date": "2026-12-04T04:50+00:00",
+ "sources": [
+  {
+   "title": "RBI hikes repo rate by 50 bps to 6%; retains calibrated tightening stance",
+   "link": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+   "source": "Business Standard"
+  },
+  {
+   "title": "RBI Repo Rate Decision 2026 LIVE: Governor Sanjay Malhotra announces rate hike by 50 bps, loans to be costlier",
+   "link": "https://www.indiatvnews.com/business/news/rbi-repo-rate-decision-2026-live-monetary-policy-committee-mpc-outcome-announcement-by-governor-sanjay-malhotra-check-details-gdp-stock-market-2026-12-04-1061031",
+   "source": "India TV News"
+  },
+  {
+   "title": "RBI hikes repo rate by 50 bps to 6%: Key Highlights",
+   "link": "https://www.zeebiz.com/economy-infra/news-rbi-hikes-repo-rate-by-50-bps-to-6-key-highlights-406435",
+   "source": "Zee Business"
+  },
+  {
+   "title": "RBI MPC December Meeting 2026 Live Updates",
+   "link": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/",
+   "source": "Upstox"
+  },
+  {
+   "title": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations",
+   "link": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/",
+   "source": "Kotak Neo"
+  },
+  {
+   "title": "India Interest Rate",
+   "link": "https://tradingeconomics.com/india/interest-rate",
+   "source": "Trading Economics"
+  }
+ ]
+}

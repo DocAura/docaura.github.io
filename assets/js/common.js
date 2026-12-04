@@ -394,15 +394,47 @@
       if (!big) return;
       big.hidden = false;
       var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-      big.querySelectorAll('b[data-k]').forEach(function (el) {
-        var end = Number(t[el.getAttribute('data-k')]) || 0;
-        if (reduce) { el.textContent = fmt(end); return; }
-        var t0 = performance.now(), dur = 1600;
-        (function step(now) {
-          var k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-          el.textContent = fmt(end * e);
-          if (k < 1) requestAnimationFrame(step);
-        })(t0);
+      // 3D rolling odometer: each digit is a drum of 0-9 that spins into place
+      function odometer(el, end) {
+        var str = fmt(end); el.textContent = ''; el.classList.add('odo'); el.setAttribute('aria-label', str);
+        var drums = [];
+        str.split('').forEach(function (ch, i) {
+          if (!/\d/.test(ch)) { var sep = document.createElement('span'); sep.className = 'odo-sep'; sep.textContent = ch; el.appendChild(sep); return; }
+          var d = document.createElement('span'); d.className = 'odo-d'; d.setAttribute('aria-hidden', 'true');
+          var strip = document.createElement('span'); strip.className = 'odo-strip';
+          for (var r = 0; r < 3; r++) for (var n = 0; n < 10; n++) { var c = document.createElement('span'); c.textContent = n; strip.appendChild(c); }
+          d.appendChild(strip); el.appendChild(d);
+          drums.push({ strip: strip, n: Number(ch), i: drums.length });
+        });
+        var total = drums.length;
+        requestAnimationFrame(function () { requestAnimationFrame(function () {
+          drums.forEach(function (x) {
+            var spins = 1 + (total - x.i);   // right-hand digits spin more, like a real counter
+            x.strip.style.transitionDelay = (x.i * 90) + 'ms';
+            x.strip.style.transitionDuration = (1400 + (total - x.i) * 220) + 'ms';
+            x.strip.style.transform = 'translateY(' + (-(Math.min(spins, 2) * 10 + x.n) * 1.2) + 'em)';
+          });
+        }); });
+      }
+      function run() {
+        big.querySelectorAll('b[data-k]').forEach(function (el) {
+          var end = Number(t[el.getAttribute('data-k')]) || 0;
+          if (reduce) { el.textContent = fmt(end); return; }
+          odometer(el, end);
+        });
+        big.classList.add('rolled');
+      }
+      if ('IntersectionObserver' in window && !reduce) {
+        var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); run(); } }, { threshold: .4 });
+        io.observe(big);
+      } else run();
+      // gentle 3D tilt that follows the finger / mouse
+      if (!reduce) big.querySelectorAll('.tot').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          card.style.transform = 'perspective(600px) rotateY(' + (x * 14) + 'deg) rotateX(' + (-y * 14) + 'deg) translateZ(6px)';
+        });
+        card.addEventListener('pointerleave', function () { card.style.transform = ''; });
       });
     }).catch(function () {});
   })();

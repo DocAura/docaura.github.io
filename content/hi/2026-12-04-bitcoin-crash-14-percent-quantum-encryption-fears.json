@@ -1,0 +1,78 @@
+{
+ "topic": "Bitcoin falls nearly 14% to $50,861 on December 3 2026 after NSA and big tech post-quantum encryption warning; crypto market below $2 trillion; liquidations; can bitcoin be hacked by quantum computers or AI",
+ "kicker": "क्रिप्टो क्रैश",
+ "title": "Bitcoin एक दिन में करीब 14% गिरकर $50,861 पर। क्या यह हैक हो सकता है?",
+ "description": "Bitcoin price crash: बड़ी टेक कंपनियों और NSA की एन्क्रिप्शन चेतावनी के बाद बिटकॉइन करीब 14% टूटा। जानें वजह और हैकिंग का सच।",
+ "tldr": [
+  "3 दिसंबर को बिटकॉइन करीब 14% गिरा और $50,861 तक पहुंचा, जो दो साल से ज़्यादा का निचला स्तर है।",
+  "पूरा क्रिप्टो बाज़ार सितंबर 2024 के बाद पहली बार $2 ट्रिलियन से नीचे चला गया।",
+  "वजह एन्क्रिप्शन पर टेक कंपनियों और NSA की चेतावनी थी। विशेषज्ञों के मुताबिक असली हमले का कोई सार्वजनिक सबूत नहीं है।"
+ ],
+ "tags": [
+  "बिटकॉइन क्रैश",
+  "bitcoin price today",
+  "क्रिप्टो बाज़ार",
+  "क्वांटम कंप्यूटर",
+  "पोस्ट-क्वांटम क्रिप्टोग्राफी"
+ ],
+ "sections": [
+  {
+   "heading": "बिटकॉइन कितना गिरा?",
+   "paragraphs": [
+    "गुरुवार, 3 दिसंबर को बिटकॉइन करीब 14% टूट गया। रॉयटर्स के मुताबिक एक समय यह $50,861 तक आ गया।",
+    "यह दो साल से भी ज़्यादा समय का सबसे निचला स्तर है। CoinGecko के आंकड़ों के अनुसार 24 घंटे में क्रिप्टो बाज़ार से करीब $200 अरब साफ हो गए।",
+    "पूरे बाज़ार की कीमत सितंबर 2024 के बाद पहली बार $2 ट्रिलियन से नीचे आई। CoinGlass के मुताबिक करीब $1.86 अरब के उधार वाले सौदे एक दिन में कट गए।"
+   ]
+  },
+  {
+   "heading": "अचानक गिरावट क्यों आई?",
+   "paragraphs": [
+    "Crypto Briefing के अनुसार न कोई एक्सचेंज डूबा, न कोई हैक हुआ। डर की वजह एन्क्रिप्शन पर आई एक चेतावनी थी।",
+    "OpenAI, Anthropic, Microsoft, Google, Oracle और Apple ने मिलकर संस्थाओं से पोस्ट-क्वांटम क्रिप्टोग्राफी अपनाने को कहा। इससे पहले अमेरिकी NSA ने चेताया था कि AI कंपनियों की कुछ खोजें एन्क्रिप्शन के लिए खतरा बन सकती हैं।",
+    "Anthropic ने कहा कि उसकी खोज का असर लंबे समय में हो सकता है। लेकिन कंपनी और बाहरी विशेषज्ञों ने इसका व्यावहारिक असर छोटा बताया।"
+   ]
+  },
+  {
+   "heading": "क्या बिटकॉइन सच में हैक हो सकता है?",
+   "paragraphs": [
+    "सिद्धांत में, बहुत ताकतवर क्वांटम कंप्यूटर पब्लिक की से वॉलेट की प्राइवेट की निकाल सकता है। फिर चोर नकली लेनदेन कर सकता है, और ब्लॉकचेन पर भुगतान वापस नहीं होता।",
+    "लेकिन ऐसी मशीन आज मौजूद नहीं है। WasabiCard के रे यांग ने रॉयटर्स से कहा कि मौजूदा AI या क्वांटम कंप्यूटर से खतरे का कोई सार्वजनिक सबूत नहीं है।",
+    "Binance की सह-CEO यी ही ने भी कहा कि हालिया प्रगति से बिटकॉइन को तुरंत कोई खतरा नहीं है। वहीं Coinbase के CEO ब्रायन आर्मस्ट्रांग ने अंदरूनी मेमो में \"कोड रेड\" घोषित किया।"
+   ]
+  },
+  {
+   "heading": "आगे क्या होगा?",
+   "paragraphs": [
+    "असली चुनौती अपग्रेड की है। नियामक संस्था IOSCO के मुताबिक ब्लॉकचेन में बदलाव मुश्किल है, क्योंकि हज़ारों लोगों की सहमति चाहिए।",
+    "बिटकॉइन डेवलपर्स अभी तय नहीं कर पाए हैं कि कौन सा उपाय कब लागू हो। Ethereum Foundation ने 2029 तक पूरी क्वांटम सुरक्षा का लक्ष्य रखा है।",
+    "डर से भी कीमतें तेज़ी से ऊपर-नीचे हो सकती हैं। यह लेख सामान्य जानकारी है, निवेश सलाह नहीं।"
+   ]
+  }
+ ],
+ "slug": "2026-12-04-bitcoin-crash-14-percent-quantum-encryption-fears",
+ "lang": "hi",
+ "category": "tech",
+ "date": "2026-12-04T00:55+00:00",
+ "sources": [
+  {
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "link": "https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/",
+   "source": "Reuters via Daily Maverick"
+  },
+  {
+   "title": "Bitcoin plunges nearly 14% as crypto market falls below $2 trillion",
+   "link": "https://cryptobriefing.com/bitcoin-plunges-crypto-market-below-2-trillion/",
+   "source": "Crypto Briefing"
+  },
+  {
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "link": "http://www.kitco.com/news/off-the-wire/2026-12-03/crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption",
+   "source": "Kitco"
+  },
+  {
+   "title": "Morning Recap - December 4, 2026",
+   "link": "https://www.thestandard.com.hk/news/article/350431/Morning-Recap-December-4-2026",
+   "source": "The Standard"
+  }
+ ]
+}

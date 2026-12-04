@@ -1,0 +1,74 @@
+{
+ "topic": "Botswana elephant deaths",
+ "kicker": "Kalahari water crisis",
+ "title": "41 elephants died near a Kalahari diamond mine. Why did the water stop?",
+ "description": "At least 41 elephants are suspected dead in Botswana's Central Kalahari after a water pump failed. What broke, and could more die?",
+ "tldr": [
+  "At least 41 elephants are suspected dead near the Gope diamond mine in Botswana's Central Kalahari Game Reserve.",
+  "The government says 'prolonged water deprivation' is the likely cause. Post-mortems are still pending.",
+  "Officials told the BBC the elephants damaged the pipeline themselves. Pumping restarted in mid-November."
+ ],
+ "tags": [
+  "Botswana elephants",
+  "elephant deaths",
+  "Central Kalahari",
+  "Kalahari water pump",
+  "wildlife news",
+  "El Nino drought"
+ ],
+ "sections": [
+  {
+   "heading": "Why did the water stop?",
+   "paragraphs": [
+    "A water-pumping system broke down near the Gope diamond mine in Botswana's Central Kalahari Game Reserve. Elephants there drink almost only from pumped watering holes.",
+    "Moemi Batshabang, director of Botswana's wildlife department, told the BBC the elephants damaged the pipeline themselves. \"The pipeline damage was so extensive and reinstating it took a lot of time,\" he said.",
+    "A generator was also damaged. Pumping resumed in mid-November after repairs, according to officials."
+   ]
+  },
+  {
+   "heading": "How many elephants died?",
+   "paragraphs": [
+    "At least 41 elephants are suspected dead. Wildlife officers first found three carcasses, then more later, Batshabang said. They did not all die at once.",
+    "In a statement on Tuesday, the government said a first assessment points to \"prolonged water deprivation\" as the likely cause. Post-mortem tests will confirm it.",
+    "An aerial search is now checking the wider wilderness for more carcasses."
+   ]
+  },
+  {
+   "heading": "Why the Kalahari depends on pumps",
+   "paragraphs": [
+    "The reserve covers nearly 53,000 square km. It has very few natural water sources.",
+    "Pumps lift water from deep boreholes using diesel or solar power. A 2024 study found that year-round water changed some elephants' migration, so herds now stay near spots like Gope.",
+    "So when a pump fails, elephants that have settled there have nowhere close to go."
+   ]
+  },
+  {
+   "heading": "Could more elephants die?",
+   "paragraphs": [
+    "Water at Gope is back, but Batshabang warned more elephants could die elsewhere while the heat lasts. Officials also fear El Niño will bring hotter, drier weather.",
+    "The government plans weekly checks of watering points, full-time officers at the site and new solar pumps.",
+    "Botswana has over 130,000 elephants, nearly a third of Africa's total. In 2020, more than 300 died there from toxic algae in waterholes."
+   ]
+  }
+ ],
+ "slug": "2026-12-04-botswana-41-elephants-dead-water-pump-kalahari",
+ "lang": "en",
+ "category": "science",
+ "date": "2026-12-04T06:55+00:00",
+ "sources": [
+  {
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "link": "https://www.the-star.co.ke/news/africa/2026-12-03-botswana-over-40-elephants-die-after-water-pump-failure",
+   "source": "The Star (Kenya) / BBC News"
+  },
+  {
+   "title": "More than 40 elephants suspected dead after water supply fails in Botswana reserve",
+   "link": "https://www.getaway.co.za/news/more-than-40-elephants-suspected-dead-after-water-supply-fails-in-botswana-reserve/",
+   "source": "Getaway Magazine"
+  },
+  {
+   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+   "link": "https://www.myjoyonline.com/botswana-investigates-deaths-of-over-40-elephants-after-water-pump-failure/",
+   "source": "MyJoyOnline"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "topic": "NASA releases first images from the Nancy Grace Roman Space Telescope",
+ "slug": "2026-12-08-nasa-roman-telescope-first-images-300-million-stars",
+ "lang": "en",
+ "date": "2026-12-08T23:40+00:00",
+ "category": "science",
+ "kicker": "Space telescope",
+ "title": "NASA's Roman telescope shows 300 million stars in one image. What's next?",
+ "description": "NASA's Roman Space Telescope first images: 300 million stars at the Milky Way's heart, a billion-pixel Carina Nebula, and a hunt for 100,000 planets.",
+ "tldr": [
+  "NASA released the first seven images from the Nancy Grace Roman Space Telescope on 7 December at a science meeting in San Francisco.",
+  "One mosaic of the Milky Way's centre shows over 300 million stars, captured in under a day, Spaceflight Now reports.",
+  "Full science work starts by 1 January 2027. Roman will map dark energy and dark matter and aims to find over 100,000 planets."
+ ],
+ "tags": [
+  "NASA Roman Space Telescope",
+  "Roman first images",
+  "Carina Nebula",
+  "Milky Way",
+  "Dark energy",
+  "Exoplanets"
+ ],
+ "sections": [
+  {
+   "heading": "What did NASA just show?",
+   "paragraphs": [
+    "NASA released the first seven images from its new Nancy Grace Roman Space Telescope on Monday, 7 December. NASA chief Jared Isaacman unveiled them at the American Geophysical Union meeting in San Francisco.",
+    "The biggest is a mosaic of the Milky Way's centre. It has 10 billion pixels and more than 300 million stars, Spaceflight Now reports. Roman took it in under a day.",
+    "Another image shows the Carina Nebula, about 7,500 light-years away. NASA says it holds over 2 million stars and took just 9 hours. Older telescopes would have needed over a month."
+   ]
+  },
+  {
+   "heading": "Why is Roman so fast?",
+   "paragraphs": [
+    "Roman's main mirror is 2.4 metres wide, the same size as Hubble's. But its 300-megapixel camera sees an area at least 100 times larger in one shot.",
+    "NASA says that lets Roman survey the sky about 1,000 times faster than Hubble. \"Roman is a survey machine,\" said instrument scientist Josh Schlieder.",
+    "The other images show the Orion Nebula, the Large Magellanic Cloud, a far-off galaxy cluster and a pair of galaxies about 65 million light-years away. One Large Magellanic Cloud image alone used 2.5 terabytes of data."
+   ]
+  },
+  {
+   "heading": "What will Roman hunt for?",
+   "paragraphs": [
+    "Its first big job is the dark side of the universe. Roman will map how galaxies spread across space to study dark energy and dark matter.",
+    "It also aims to find more than 100,000 planets around other stars. It will watch the centre of our galaxy every 12 minutes for 438 days to catch them.",
+    "A special tool called a coronagraph blocks starlight to spot planets. In tests it blocked more than 99.9999% of a star's light, according to Spaceflight Now."
+   ]
+  },
+  {
+   "heading": "What happens next?",
+   "paragraphs": [
+    "Roman launched on 30 August on a SpaceX Falcon Heavy. It is settling into orbit about 1.5 million km from Earth.",
+    "Full science operations begin by 1 January 2027. Unlike Hubble and Webb, its data will go public as soon as it is processed.",
+    "The mission cost about $4.3 billion and came in under budget. \"It's a perfect Christmas gift,\" Harvard astrophysicist Rodrigo Cordova Rosado told ABC News."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "First images from NASA's Roman Telescope capture unprecedented detail of the cosmos",
+   "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+   "source": "Spaceflight Now"
+  },
+  {
+   "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
+   "source": "NASA Science"
+  },
+  {
+   "title": "A new window on the universe: NASA's Roman Telescope captures first images",
+   "link": "https://www.abc.net.au/news/science/2026-12-08/nasa-releases-first-images-from-roman-telescope/107470898",
+   "source": "ABC News (Australia)"
+  },
+  {
+   "title": "NASA Invites Media, Public to View Roman Telescope's First Images",
+   "link": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+   "source": "NASA"
+  }
+ ]
+}

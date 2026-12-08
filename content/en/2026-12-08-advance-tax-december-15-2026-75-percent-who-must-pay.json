@@ -1,0 +1,75 @@
+{
+  "topic": "Advance tax third instalment due 15 December 2026",
+  "slug": "2026-12-08-advance-tax-december-15-2026-75-percent-who-must-pay",
+  "lang": "en",
+  "date": "2026-12-08T12:40+00:00",
+  "category": "lifestyle",
+  "kicker": "Tax deadline",
+  "title": "Advance tax: 75% is due by Dec 15, or pay 1% a month. Who must pay?",
+  "description": "Advance tax third instalment is due on 15 December 2026. Who must pay 75% of their tax, who is exempt, the interest for missing it and how to pay online.",
+  "tldr": [
+    "The third advance tax instalment for tax year 2026-27 is due on Tuesday, 15 December 2026. By then, 75% of your yearly tax should be paid.",
+    "It applies if your tax after TDS and TCS is Rs 10,000 or more. Resident senior citizens with no business income are exempt.",
+    "Missing it costs 1% a month on the shortfall for three months under Section 425 of the new Income-tax Act, 2025."
+  ],
+  "tags": [
+    "Advance tax",
+    "Advance tax due date",
+    "December 15 deadline",
+    "Income tax 2026-27",
+    "Section 425",
+    "Income-tax Act 2025"
+  ],
+  "sections": [
+    {
+      "heading": "What is due on 15 December?",
+      "paragraphs": [
+        "The third instalment of advance tax for tax year 2026-27 is due on Tuesday, 15 December 2026.",
+        "By that date, you should have paid at least 75% of your estimated tax for the year. This is a running total, so June and September payments count.",
+        "The schedule is 15% by 15 June, 45% by 15 September, 75% by 15 December and 100% by 15 March 2027, Taxmann and CalcGuru note."
+      ]
+    },
+    {
+      "heading": "Who has to pay, and who does not",
+      "paragraphs": [
+        "You must pay if your tax for the year, after TDS and TCS, is Rs 10,000 or more. This often catches salaried people with rent, interest or capital gains income.",
+        "Freelancers, consultants, traders and landlords are the usual payers. Their income is not fully covered by TDS.",
+        "Resident senior citizens aged 60 or more are exempt if they have no business or professional income.",
+        "People using the presumptive scheme for small business or professions pay nothing now. They pay the full amount by 15 March 2027."
+      ]
+    },
+    {
+      "heading": "What happens if you miss it",
+      "paragraphs": [
+        "Under Section 425 of the Income-tax Act, 2025, a shortfall at the December instalment draws 3% interest. That is 1% a month for three months, the Income Tax Department's text shows.",
+        "Section 425 replaces the old Section 234C. A separate rule, Section 424, adds 1% a month if you pay less than 90% by 31 March.",
+        "CalcGuru gives an example. A consultant owing Rs 90,000 for December who waits until March would pay about Rs 2,700 in interest."
+      ]
+    },
+    {
+      "heading": "How to pay in a few minutes",
+      "paragraphs": [
+        "Estimate your full-year income and tax. Subtract TDS, TCS and what you paid in June and September.",
+        "Pay the balance through e-Pay Tax on the Income Tax e-filing portal. Choose advance tax (minor head 100).",
+        "Save the challan number (CIN). Pay a few days early, as bank servers can be slow near the deadline."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Interest for deferment of advance tax (Section 425, Income-tax Act, 2025)",
+      "link": "https://www.incometaxindia.gov.in/w/section-425-6",
+      "source": "Income Tax Department"
+    },
+    {
+      "title": "Advance tax under the Income-tax Act 2025",
+      "link": "https://www.taxmann.com/post/blog/advance-tax-income-tax-act-2025",
+      "source": "Taxmann"
+    },
+    {
+      "title": "Advance tax third instalment due 15 December: 75% for Tax Year 2026-27",
+      "link": "https://calcguru.in/tax-updates/advance-tax-third-instalment-15-december-2026/",
+      "source": "CalcGuru"
+    }
+  ]
+}

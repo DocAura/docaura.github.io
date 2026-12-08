@@ -1,0 +1,85 @@
+{
+ "topic": "Nipah virus deaths in Telangana's Jagtial and Karimnagar linked to palm toddy: how Nipah spreads, symptoms and safety tips",
+ "kicker": "Nipah alert",
+ "title": "Telangana Nipah deaths linked to toddy, 350 tracked. How does it spread?",
+ "description": "Nipah virus in Telangana: deaths in Jagtial and Karimnagar linked to palm toddy. How Nipah spreads, its symptoms and how to stay safe.",
+ "tldr": [
+  "Deaths in Telangana's Jagtial and Karimnagar districts have been linked to Nipah and to drinking palm toddy.",
+  "About 350 people who drank toddy between November 15 and 20 are being tracked, and toddy sales are halted in Jagtial.",
+  "Nipah spreads from fruit bats through contaminated food and drink, and through close contact with a sick person's body fluids."
+ ],
+ "tags": [
+  "Nipah virus",
+  "Nipah Telangana",
+  "Jagtial",
+  "Toddy",
+  "Nipah symptoms",
+  "Karimnagar"
+ ],
+ "sections": [
+  {
+   "heading": "How Nipah spreads",
+   "paragraphs": [
+    "Nipah is a virus that lives in fruit bats. People catch it in three main ways, according to health officials quoted by Business Today.",
+    "The first is food or drink that bats have touched, such as raw palm sap or toddy. The second is contact with infected animals. The third is close contact with the body fluids of a sick person.",
+    "Experts told Telangana Today that Nipah does not spread through the air as easily as COVID-19. That is why careful contact tracing can contain it."
+   ]
+  },
+  {
+   "heading": "What happened in Telangana",
+   "paragraphs": [
+    "Several people with high fever and breathing trouble died over about ten days in Jagtial and Karimnagar districts. ETV Bharat counts four such deaths.",
+    "Reports differ on how many are lab-confirmed. The South First and Deccan Chronicle report two deaths that tested positive. ETV Bharat says one sample was positive at the virology lab in Pune. Samples have been sent for re-testing.",
+    "Officials link the cases to palm toddy. Jagtial Collector Satya Prasad said, \"We are tracking approximately 350 people\" who drank toddy between November 15 and 20.",
+    "Toddy tapping and sales are halted in Jagtial. The state formed six committees and a 24-hour control room. A mobile BSL-3 lab from ICMR-NIV Pune is helping with quick tests."
+   ]
+  },
+  {
+   "heading": "Symptoms to watch for",
+   "paragraphs": [
+    "Early signs include fever, headache, muscle pain, vomiting, cough and difficulty breathing. Severe cases can cause brain swelling, seizures and coma.",
+    "Symptoms usually appear 3 to 14 days after infection, ETV Bharat reports, citing the WHO. The WHO puts the death rate at 40% to 75%. There is no approved vaccine or medicine yet.",
+    "Officials ask anyone with these symptoms who drank toddy or met a patient to go to the nearest government hospital and say so."
+   ]
+  },
+  {
+   "heading": "How to stay safe",
+   "paragraphs": [
+    "Avoid raw toddy and neera for now, especially in Jagtial and Karimnagar. Do not eat fruit that is bitten or found on the ground.",
+    "Wash fruit well and wash your hands often with soap. Do not touch dead bats or sick animals.",
+    "These are general precautions from health officials. Follow updates from the Telangana health department and your doctor."
+   ]
+  }
+ ],
+ "slug": "2026-12-08-nipah-virus-telangana-toddy-symptoms-how-it-spreads",
+ "lang": "en",
+ "category": "science",
+ "date": "2026-12-08T05:40+00:00",
+ "sources": [
+  {
+   "title": "Two confirmed Nipah deaths in Telangana's Jagtial; toddy sales halted, 350 people under surveillance",
+   "link": "https://thesouthfirst.com/health/two-confirmed-nipah-deaths-in-telanganas-jagtial-toddy-sales-halted-350-people-under-surveillance/",
+   "source": "The South First"
+  },
+  {
+   "title": "Nipah Virus Scare In Telangana: 1 Confirmed Positive, 4 Suspected Deaths Linked To Toddy",
+   "link": "https://www.etvbharat.com/en/state/nipah-virus-scare-in-telangana-one-tests-positive-four-deaths-under-observation-nearly-350-contacts-quarantined-enn26120800676",
+   "source": "ETV Bharat"
+  },
+  {
+   "title": "Nipah Confirmed in Two Deaths in Telangana; Health Dept Sends Samples for Re-Test",
+   "link": "https://www.deccanchronicle.com/southern-states/telangana/nipah-confirmed-in-two-deaths-in-telangana-health-dept-sends-samples-for-re-test-2011805",
+   "source": "Deccan Chronicle"
+  },
+  {
+   "title": "Nipah scare in Telangana: Two dead, some test positive; govt halts toddy sales",
+   "link": "https://www.businesstoday.in/india/story/nipah-scare-in-telangana-two-dead-some-test-positive-govt-halts-toddy-sales-571750-2026-12-07",
+   "source": "Business Today"
+  },
+  {
+   "title": "Two suspected Nipah virus deaths in Telangana; Central team deployed",
+   "link": "https://telanganatoday.com/centre-state-step-up-nipah-surveillance",
+   "source": "Telangana Today"
+  }
+ ]
+}

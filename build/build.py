@@ -233,6 +233,11 @@ def faq_schema(faqs):
     return '<script type="application/ld+json">%s</script>' % json.dumps(data)
 
 GUIDES = []  # filled in main(): list of article metas
+# Near-duplicate size pages kept for visitors (links still work) but kept out of search results,
+# so Google sees fewer, richer pages. Their canonical points to the main tool.
+NOINDEX = {'resize-image-to-15kb': 'resize-image', 'resize-image-to-30kb': 'resize-image', 'resize-image-to-40kb': 'resize-image',
+           'resize-image-to-500kb': 'resize-image', 'compress-pdf-to-150kb': 'compress-pdf', 'compress-pdf-to-300kb': 'compress-pdf',
+           'compress-pdf-to-2mb': 'compress-pdf'}
 
 def guide_cards(r, limit=None, exclude=None):
     items = [g for g in GUIDES if g['slug'] != exclude][:limit]
@@ -794,6 +799,8 @@ def page(meta, body):
     title = base_t if BRAND['name'] in base_t or len(base_t + sfx) > 60 else base_t + sfx
     meta = dict(meta, desc=short_desc(meta['desc']))
     canonical = '<link rel="canonical" href="%s">' % url if SITE_URL and slug != '404' else ''
+    if slug in NOINDEX and SITE_URL:
+        canonical = '<link rel="canonical" href="%s/%s/">' % (SITE_URL, NOINDEX[slug])
     og = ''
     if SITE_URL:
         og = ('<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
@@ -813,7 +820,7 @@ def page(meta, body):
         u = lambda sl: SITE_URL + '/' + (sl + '/' if sl else '')
         hreflang = ('<link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="hi" href="%s">'
                     '<link rel="alternate" hreflang="x-default" href="%s">') % (u(en_slug), u(hi_slug), u(en_slug))
-    robots = '<meta name="robots" content="noindex">' if slug == '404' else ''
+    robots = '<meta name="robots" content="noindex">' if slug == '404' else '<meta name="robots" content="noindex, follow">' if slug in NOINDEX else ''
     return '''<!doctype html>
 <html lang="%(lang)s">
 <head>
@@ -883,7 +890,7 @@ def main():
         out = os.path.join(ROOT, '404.html') if slug == '404' else os.path.join(ROOT, slug, 'index.html') if slug else os.path.join(ROOT, 'index.html')
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, 'w', encoding='utf-8').write(page(meta, body))
-        if slug != '404':
+        if slug != '404' and slug not in NOINDEX:
             urls.append((SITE_URL + '/' + (slug + '/' if slug else ''), meta.get('priority', '0.8')))
         print('built', os.path.relpath(out, ROOT))
     today = datetime.date.today().isoformat()
@@ -898,8 +905,7 @@ def main():
     open(os.path.join(ROOT, '.well-known', 'security.txt'), 'w').write('Contact: mailto:%s\nExpires: %d-12-31T23:59:59Z\nPreferred-Languages: en, hi\nCanonical: %s/.well-known/security.txt\nPolicy: %s/privacy/\n' % (CONFIG['contact_email'], datetime.date.today().year + 1, SITE_URL, SITE_URL))
     # Digital Asset Links: lets the Android app (online.docaura.app) open docaura.online full-screen, without a browser bar
     open(os.path.join(ROOT, '.well-known', 'assetlinks.json'), 'w').write('[{\n  "relation": ["delegate_permission/common.handle_all_urls"],\n  "target": {\n    "namespace": "android_app",\n    "package_name": "online.docaura.app",\n    "sha256_cert_fingerprints": ["6B:23:17:EE:3D:62:29:5C:EF:7D:3F:70:04:A8:7E:34:55:2D:2A:12:A7:98:6E:E2:9A:B2:37:80:8F:6C:18:43"]\n  }\n}]\n')
-    # Trendy News (/trendynews/) is built separately and keeps its own sitemap
-    open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\nSitemap: %s/trendynews/sitemap.xml\n' % (SITE_URL, SITE_URL))
+    open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' % SITE_URL)
     print('built sitemap.xml, robots.txt')
 
 if __name__ == '__main__':

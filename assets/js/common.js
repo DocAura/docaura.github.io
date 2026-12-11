@@ -29,7 +29,7 @@
   var APP = (function () {
     var flag = null;
     try { if (/[?&]source=app\b/.test(location.search)) sessionStorage.setItem('docaura-app', '1'); flag = sessionStorage.getItem('docaura-app'); } catch (e) {}
-    return flag === '1' || (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || document.referrer.indexOf('android-app://') === 0;
+    return window.DOCAURA_NATIVE || flag === '1' || (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || document.referrer.indexOf('android-app://') === 0;
   })();
   if (APP) document.documentElement.classList.add('app-mode');
 
@@ -44,7 +44,7 @@
         localStorage.setItem('docaura-recent', JSON.stringify(rec.slice(0, 6)));
       } catch (e) {}
     }
-    if (!APP) return;
+    if (!APP || window.DOCAURA_NATIVE) return;   // the native app draws its own tab bar
     // Bottom tab bar
     var tabs = [['', '🏠', 'Home'], ['resize-image/', '🖼️', 'Photo'], ['compress-pdf/', '📄', 'PDF'], ['resume-builder/', '📋', 'Resume'], ['open/', '📂', 'Open']];
     var nav = document.createElement('nav'); nav.className = 'app-tabs'; nav.setAttribute('aria-label', 'App');

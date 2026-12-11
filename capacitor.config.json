@@ -1,0 +1,3 @@
+{ "appId": "online.docaura.app", "appName": "DocAura", "webDir": "www",
+  "android": { "allowMixedContent": false, "backgroundColor": "#ffffff" },
+  "server": { "androidScheme": "https" } }

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DocAura</string>
+    <string name="title_activity_main">DocAura</string>
+    <string name="package_name">online.docaura.app</string>
+    <string name="custom_url_scheme">online.docaura.app</string>
+</resources>

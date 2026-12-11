@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3B2D8F">
+<title>DocAura</title>
+<link rel="stylesheet" href="app/home.css">
+<script>window.APP_PAGES = {{PAGES}};</script>
+</head><body>
+<header class="top">
+  <img src="assets/img/icon-192.png" alt="" width="40" height="40">
+  <div><b>DocAura</b><small>Works offline · files stay on your phone</small></div>
+</header>
+
+<main>
+<section id="home" class="tab">
+  <div class="hero">
+    <h1>What do you need to do?</h1>
+    <div class="big-actions">
+      <label class="big pick"><input type="file" id="pick" accept="image/*,application/pdf" multiple hidden>
+        <svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 10v6M9 13h6"/></svg>
+        <span><b>Open a file</b><small>Photo or PDF</small></span></label>
+      <label class="big cam"><input type="file" id="cam" accept="image/*" capture="environment" hidden>
+        <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="14" r="3.5"/></svg>
+        <span><b>Use camera</b><small>Scan or take photo</small></span></label>
+    </div>
+  </div>
+  <h2>Popular</h2>
+  <div class="quick">{{QUICK}}</div>
+  <div id="recent-wrap" hidden><h2>Recent</h2><div class="quick" id="recent"></div></div>
+  <div class="note"><b>🔒 Private:</b> every tool runs inside this app. Your photos and documents are never uploaded.</div>
+</section>
+
+<section id="tools" class="tab" hidden>
+  <input type="search" id="q" placeholder="Search tools — e.g. 50KB, merge, EMI" aria-label="Search tools">
+  <div id="list">{{TOOLS}}</div>
+</section>
+
+<section id="files" class="tab" hidden>
+  <h1>My files</h1>
+  <p class="sub">Everything you make is saved in <b>Downloads › DocAura</b> and listed here.</p>
+  <div id="flist"></div>
+</section>
+
+<section id="about" class="tab" hidden>
+  <h1>About DocAura</h1>
+  <div class="card">
+    <p>Free tools for photos, PDFs and resumes. No account, no ads inside the app, and your files never leave your phone.</p>
+    <p class="ver">Version {{VERSION}}</p>
+  </div>
+  <div class="links">
+    <a href="privacy/">Privacy policy</a>
+    <a href="terms/">Terms</a>
+    <a href="mailto:hello@docaura.online">Email us: hello@docaura.online</a>
+    <a href="https://docaura.online/">Visit docaura.online</a>
+  </div>
+</section>
+</main>
+
+<nav class="tabs">
+  <a href="#home" data-t="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><small>Home</small></a>
+  <a href="#tools" data-t="tools"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><small>Tools</small></a>
+  <a href="#files" data-t="files"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><small>My files</small></a>
+  <a href="#about" data-t="about"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><small>About</small></a>
+</nav>
+
+<div class="sheet-bg" id="sheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t">
+    <div class="grab"></div>
+    <h2 id="sh-t">Choose a tool</h2>
+    <p class="sub" id="sh-f"></p>
+    <div class="quick" id="sh-list"></div>
+    <button type="button" class="cancel" id="sh-x">Cancel</button>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script>window.TOOL_INFO = {{INFO}};</script>
+<script src="app/home.js"></script>
+</body></html>

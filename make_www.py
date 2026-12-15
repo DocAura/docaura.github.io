@@ -1,7 +1,7 @@
 import os, re, shutil, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.environ.get('SITE', '/home/claude/docaura'); OUT = os.path.join(HERE, 'www'); SH = os.path.join(HERE, 'shell')
-VERSION = '1.2.0'
+VERSION = '1.2.1'
 home = open(os.path.join(SRC, 'index.html')).read()
 grid = home[home.find('id="tool-grid"'):]
 grid = grid[:grid.find('</div>', grid.find('</a><h3') if False else 0)] if False else grid
@@ -64,6 +64,15 @@ sh = open(os.path.join(SH, 'index.html')).read()
 sh = (sh.replace('{{PAGES}}', json.dumps(pages)).replace('{{QUICK}}', ''.join(q(s) for s in POPULAR if s in info))
         .replace('{{TOOLS}}', tools_html).replace('{{VERSION}}', VERSION)
         .replace('{{INFO}}', json.dumps({k: {'name': v['name'], 'icon': v['icon']} for k, v in info.items()})))
+import base64
+css = open(os.path.join(SH, 'home.css')).read()
+js = open(os.path.join(SH, 'home.js')).read()
+logo = 'data:image/png;base64,' + base64.b64encode(open(os.path.join(SRC, 'assets/img/icon-192.png'), 'rb').read()).decode()
+sh = sh.replace('<link rel="stylesheet" href="app/home.css">', '<style>' + css + '</style>')
+sh = sh.replace('<script src="app/home.js"></script>', '<script>' + js + '</script>')
+sh = sh.replace('src="assets/img/icon-192.png"', 'src="' + logo + '"')
+# Safe sizes even if styles fail
+sh = re.sub(r'<svg viewBox="0 0 24 24">', '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">', sh)
 open(os.path.join(OUT, 'index.html'), 'w').write(sh)
 open(os.path.join(OUT, 'app', 'flag.js'), 'w').write('window.DOCAURA_NATIVE=1;window.APP_PAGES=%s;\n' % json.dumps(pages))
 missing = [s for s in POPULAR if s not in info]

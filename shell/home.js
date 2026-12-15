@@ -108,3 +108,17 @@
     }
   });
 })();
+// Self-check: can the app load the files the tools need? If not, say so plainly (helps us fix it).
+(function () {
+  fetch('assets/css/style.css', { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.text();
+  }).then(function (t) {
+    if (t.length < 1000) throw new Error('short file ' + t.length);
+  }).catch(function (e) {
+    var d = document.createElement('div'); d.className = 'note';
+    d.style.cssText = 'background:#fff3f3;border-color:#f3c0c0;color:#8a1c1c;margin-top:12px';
+    d.textContent = 'App check: tool files could not load (' + (e && e.message || e) + ', page ' + location.href + '). Please send us a screenshot.';
+    var h = document.getElementById('home'); if (h) h.appendChild(d);
+  });
+})();

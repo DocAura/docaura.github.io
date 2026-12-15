@@ -70,6 +70,19 @@
     }
   });
 
+  // ---- Android visitors on the website: a small, dismissible "Get the app" banner ----
+  document.addEventListener('DOMContentLoaded', function () {
+    if (APP || !/Android/i.test(navigator.userAgent) || /\/android-app\/?$/.test(location.pathname)) return;
+    try { if (localStorage.getItem('docaura-app-banner') === 'no') return; } catch (e) {}
+    var main = document.querySelector('main'); if (!main) return;
+    var b = document.createElement('div'); b.className = 'app-banner'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'DocAura Android app');
+    b.innerHTML = '<img src="' + ROOT + 'assets/img/icon-192.png" alt="" width="40" height="40"><div><b>Get the free DocAura app</b><br><small>Works offline · no ads · files stay on your phone</small></div>' +
+      '<a class="get" href="' + ROOT + 'android-app/">Get app</a><button type="button" aria-label="Close">×</button>';
+    b.querySelector('button').onclick = function () { b.remove(); try { localStorage.setItem('docaura-app-banner', 'no'); } catch (e) {} };
+    b.querySelector('a.get').addEventListener('click', function () { try { SK.track && SK.track('app-banner'); } catch (e) {} });
+    main.parentNode.insertBefore(b, main);
+  });
+
   // ---- Files shared to DocAura (Share → DocAura, or "Open with"): hand them to this tool's file picker ----
   if (/[?&]shared=1\b/.test(location.search) && !/\/open\/?$/.test(location.pathname) && window.caches) {
     document.addEventListener('DOMContentLoaded', function () {

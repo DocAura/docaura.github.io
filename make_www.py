@@ -36,6 +36,13 @@ def ign(d, names):
     return [n for n in names if n in skip]
 shutil.copytree(os.path.join(SRC, 'assets'), os.path.join(OUT, 'assets'), ignore=ign)
 os.makedirs(os.path.join(OUT, 'app'))
+# Android packaging unpacks .gz assets and drops the extension, so ship them unpacked and tell the OCR tool
+import gzip, glob
+for gz in glob.glob(os.path.join(OUT, '**', '*.gz'), recursive=True):
+    open(gz[:-3], 'wb').write(gzip.open(gz).read()); os.remove(gz)
+ocr = os.path.join(OUT, 'assets/js/tools/image-to-text.js')
+t = open(ocr).read(); assert 'gzip: true' in t
+open(ocr, 'w').write(t.replace('gzip: true', 'gzip: false'))
 for f in ('bridge.js', 'native.css', 'home.js', 'home.css'): shutil.copy(os.path.join(SH, f), os.path.join(OUT, 'app', f))
 
 for p in pages:

@@ -1,7 +1,7 @@
 import os, re, shutil, json, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.environ.get('SITE', '/home/claude/docaura'); OUT = os.path.join(HERE, 'www'); SH = os.path.join(HERE, 'shell')
-VERSION = '1.2.1'
+VERSION = '1.2.2'
 home = open(os.path.join(SRC, 'index.html')).read()
 grid = home[home.find('id="tool-grid"'):]
 grid = grid[:grid.find('</div>', grid.find('</a><h3') if False else 0)] if False else grid
@@ -47,17 +47,18 @@ for p in pages:
     s = re.sub(r'<link rel="manifest"[^>]*>', '', s)
     s = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>', '', s)
     s = s.replace('<script src="../assets/js/site-config.js', '<script src="../app/flag.js"></script><link rel="stylesheet" href="../app/native.css"><script src="../assets/js/site-config.js', 1)
+    s = re.sub(r'href="((?:\.\./|\./)(?:[a-z0-9-]+/)*)"', lambda m: 'href="%sindex.html"' % m.group(1), s)
     s = s.replace('</body>', '<script src="../app/bridge.js" defer></script></body>', 1)
     os.makedirs(os.path.join(OUT, p), exist_ok=True)
     open(os.path.join(OUT, p, 'index.html'), 'w').write(s)
 
 POPULAR = ['resize-image', 'compress-pdf', 'jpg-to-pdf', 'passport-photo', 'signature-resize', 'merge-pdf', 'resume-builder', 'photo-signature-joiner']
 def q(slug):
-    i = info[slug]; return '<a class="q" href="%s/" data-s="%s"><span class="ic">%s</span><span>%s</span></a>' % (slug, slug, i['icon'], html.escape(i['name']))
+    i = info[slug]; return '<a class="q" href="%s/index.html" data-s="%s"><span class="ic">%s</span><span>%s</span></a>' % (slug, slug, i['icon'], html.escape(i['name']))
 tools_html = ''
 for g, slugs in groups:
     if not slugs: continue
-    rows = ''.join('<a class="row" href="%s/" data-k="%s"><span class="ic">%s</span><span><b>%s</b><small>%s</small></span></a>' % (
+    rows = ''.join('<a class="row" href="%s/index.html" data-k="%s"><span class="ic">%s</span><span><b>%s</b><small>%s</small></span></a>' % (
         s, html.escape((info[s]['name'] + ' ' + info[s]['keys']).lower()), info[s]['icon'], html.escape(info[s]['name']), html.escape(info[s]['desc'])) for s in slugs)
     tools_html += '<div class="grp"><h2>%s</h2>%s</div>' % (html.escape(g), rows)
 sh = open(os.path.join(SH, 'index.html')).read()

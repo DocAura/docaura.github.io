@@ -18,7 +18,7 @@
 
   function card(slug) {
     var i = INFO[slug]; if (!i) return '';
-    return '<a class="q" href="' + slug + '/" data-s="' + slug + '"><span class="ic">' + i.icon + '</span><span>' + i.name + '</span></a>';
+    return '<a class="q" href="' + slug + '/index.html" data-s="' + slug + '"><span class="ic">' + i.icon + '</span><span>' + i.name + '</span></a>';
   }
 
   // ---- recent ----
@@ -58,8 +58,8 @@
     caches.open('docaura-inbox').then(function (c) {
       return Promise.all(picked.map(function (f, i) { return c.put('/__inbox/' + i, new Response(f, { headers: { 'content-type': meta[i].type } })); }))
         .then(function () { return c.put('/__inbox/meta', new Response(JSON.stringify(meta), { headers: { 'content-type': 'application/json' } })); });
-    }).then(function () { location.href = a.dataset.s + '/?shared=1'; })
-      .catch(function () { location.href = a.dataset.s + '/'; });
+    }).then(function () { location.href = a.dataset.s + '/index.html?shared=1'; })
+      .catch(function () { location.href = a.dataset.s + '/index.html'; });
   });
   ['#pick', '#cam'].forEach(function (id) {
     $(id).addEventListener('change', function () { chooser([].slice.call(this.files || [])); this.value = ''; });

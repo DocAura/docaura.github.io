@@ -80,3 +80,10 @@
 document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('nav.related').forEach(function (n) { var s = n.closest('section'); (s || n).remove(); });
 });
+
+// The app's file server answers folder addresses (/tool/) with the home screen, so always link to /tool/index.html
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+  var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (x) { return; }
+  if (u.origin === location.origin && /\/$/.test(u.pathname)) { a.href = u.pathname + 'index.html' + u.search + u.hash; }
+}, true);

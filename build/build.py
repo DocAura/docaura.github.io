@@ -233,17 +233,28 @@ def faq_schema(faqs):
     return '<script type="application/ld+json">%s</script>' % json.dumps(data)
 
 GUIDES = []  # filled in main(): list of article metas
-# Near-duplicate size pages kept for visitors (links still work) but kept out of search results,
-# so Google sees fewer, richer pages. Their canonical points to the main tool.
-NOINDEX = {'resize-image-to-15kb': 'resize-image', 'resize-image-to-30kb': 'resize-image', 'resize-image-to-40kb': 'resize-image',
-           'resize-image-to-500kb': 'resize-image', 'compress-pdf-to-150kb': 'compress-pdf', 'compress-pdf-to-300kb': 'compress-pdf',
-           'compress-pdf-to-2mb': 'compress-pdf'}
+# Pages that work for visitors but stay out of Google: utility screens, and near-copies of a main tool
+# (about 75% shared text). Fewer, richer pages are better for search and for the AdSense review.
+NOINDEX = {
+    'offline', 'open',
+    'resize-image-to-15kb', 'resize-image-to-30kb', 'resize-image-to-40kb', 'resize-image-to-200kb', 'resize-image-to-500kb',
+    'resize-signature-to-50kb',
+    'compress-pdf-to-150kb', 'compress-pdf-to-300kb', 'compress-pdf-to-500kb', 'compress-pdf-to-1mb', 'compress-pdf-to-2mb',
+    'jpg-to-png', 'png-to-jpg', 'webp-to-jpg', 'jpg-to-webp',
+    'ist-to-est', 'ist-to-pst', 'wifi-qr-code-generator', 'celsius-to-fahrenheit', 'character-counter',
+    'car-loan-emi-calculator', 'personal-loan-emi-calculator', 'lumpsum-calculator', 'reverse-gst-calculator',
+    'hi/resize-image-to-10kb', 'hi/resize-image-to-100kb',
+    'hi/compress-pdf-to-200kb', 'hi/compress-pdf-to-500kb', 'hi/compress-pdf-to-1mb',
+}
 
 def guide_cards(r, limit=None, exclude=None):
     items = [g for g in GUIDES if g['slug'] != exclude][:limit]
     return '<div class="guide-grid">' + ''.join(
         '<a class="guide-card" href="%s%s/"><span class="g-tag">%s</span><b>%s</b><span>%s</span></a>' % (
             r, g['slug'], html.escape(g.get('topic', 'Guide')), html.escape(g['h1']), html.escape(g['desc'])) for g in items) + '</div>'
+
+def nice_date(iso):
+    d = datetime.date.fromisoformat(iso); return '%d %s' % (d.day, d.strftime('%B %Y'))
 
 def article_shell(meta, body, r):
     t = TOOL_BY_SLUG.get(meta.get('cta'))
@@ -264,13 +275,13 @@ def article_shell(meta, body, r):
   </article>
   <div class="ad-slot"></div>
   <section class="section"><h2>More helpful guides</h2>%(more)s</section>
-</main>''' % dict(r=r, h1=meta['h1'], date=meta.get('date', '20 October 2026'), mins=max(2, round(words / 200)), cta=cta, body=body,
+</main>''' % dict(r=r, h1=meta['h1'], date=nice_date(meta['updated']), mins=max(2, round(words / 200)), cta=cta, body=body,
                   more=guide_cards(r, 4, meta['slug']))
 
 def article_schema(meta, url):
     if not meta.get('article'): return ''
     data = {"@context": "https://schema.org", "@type": "Article", "headline": meta['h1'], "description": meta['desc'],
-            "dateModified": meta.get('iso', '2026-10-20'), "datePublished": meta.get('iso', '2026-10-20'), "mainEntityOfPage": url,
+            "dateModified": meta['updated'], "datePublished": meta['published'], "mainEntityOfPage": url,
             "author": {"@type": "Organization", "name": BRAND['name']}, "publisher": {"@type": "Organization", "name": BRAND['name']},
             "image": SITE_URL + '/assets/img/share.png'}
     return '<script type="application/ld+json">%s</script>' % json.dumps(data)
@@ -799,8 +810,6 @@ def page(meta, body):
     title = base_t if BRAND['name'] in base_t or len(base_t + sfx) > 60 else base_t + sfx
     meta = dict(meta, desc=short_desc(meta['desc']))
     canonical = '<link rel="canonical" href="%s">' % url if SITE_URL and slug != '404' else ''
-    if slug in NOINDEX and SITE_URL:
-        canonical = '<link rel="canonical" href="%s/%s/">' % (SITE_URL, NOINDEX[slug])
     og = ''
     if SITE_URL:
         og = ('<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
@@ -816,7 +825,7 @@ def page(meta, body):
         alt_slug = HI_ALT.get(slug); en_slug, hi_slug = slug, alt_slug
     alt_link = None if alt_slug is None else (alt_slug + '/' if alt_slug else '')
     hreflang = ''
-    if alt_slug is not None and SITE_URL:
+    if alt_slug is not None and SITE_URL and not {en_slug, hi_slug} & NOINDEX:
         u = lambda sl: SITE_URL + '/' + (sl + '/' if sl else '')
         hreflang = ('<link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="hi" href="%s">'
                     '<link rel="alternate" hreflang="x-default" href="%s">') % (u(en_slug), u(hi_slug), u(en_slug))
